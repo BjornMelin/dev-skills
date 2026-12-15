@@ -20,7 +20,7 @@ Use this skill to normalize review inputs, turn them into an actionable checklis
    - Local file -> `codex-dev --json review ingest --source <file> --kind codex|zen|manual --out <json>`
 3. Render a concise summary:
    - `codex-dev --json review render --worklist <json>`
-4. Build the remediation order:
+4. Build the remediation order (verify each item on real production impact and ROI; decline speculative or diff-bloating comments with concise evidence):
    - correctness and safety first
    - review threads grouped by file or subsystem
    - minimal change that fully resolves the finding

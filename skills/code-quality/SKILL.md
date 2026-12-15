@@ -1,6 +1,6 @@
 ---
 name: code-quality
-description: "Implement, fix, simplify, refactor, or review code with evidence-based reuse, clear ownership, precise types, focused tests, and removal of accidental complexity. Use for substantive code changes and code-quality reviews. Skip prose-only, generated-only, dependency-only, or purely mechanical edits."
+description: "Implement, fix, simplify, refactor, or review substantive code with evidence-based reuse, clear ownership, precise types, focused tests, and minimal complexity."
 ---
 
 # Code quality
@@ -24,7 +24,10 @@ user decisions take precedence over generic style preferences.
 ## Find the owner before adding code
 
 Search in this order: existing project behavior and patterns, platform or
-standard library, installed dependencies, then new code or a dependency.
+standard library, installed dependencies, then new code or a dependency. Use
+`ast-grep outline` to map unfamiliar directories/exports before full reads and
+`ast-grep` (`sg`) to locate isomorphic syntax shapes across modules rather than
+relying only on guessed identifiers.
 
 Trace callers and consumers. Look for duplicate validation, defaults, contracts,
 state, cache, transformations, permissions, and error handling. Fix the root

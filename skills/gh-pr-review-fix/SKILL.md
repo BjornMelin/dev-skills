@@ -15,7 +15,7 @@ When the user invokes `$gh-pr-review-fix`, run the full closeout loop unless blo
 2. Capture fresh hosted review work:
    - `codex-dev --json pr review start --repo <owner/repo> --number <pr> --fresh`
 3. If the worklist reports zero actionable unresolved items, stop with a no-op summary.
-4. Verify each item against current code; skip stale findings with a brief reason.
+4. Verify each item against current code on real production impact and ROI; skip stale, speculative, or diff-bloating bot suggestions with concise evidence rather than blindly satisfying every comment.
 5. Apply minimal fixes, using exact suggestion fences only when `codex-dev pr review apply-suggestions` reports an exact hunk match.
 6. Run focused repo-native validation, then broad required gates once before publishing.
 7. Create scoped, semantically grouped, reviewable Conventional Commits following `references/closeout-and-commits.md`.
