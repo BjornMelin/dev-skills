@@ -1,8 +1,8 @@
 {
   "schemaVersion": "agent_skills_lab_catalog.v1",
-  "generatedAt": "2026-12-21T20:16:26.226265666Z",
+  "generatedAt": "2026-12-21T20:32:13.105010995Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "cd0ba2e892e11c2973f10df7bd34152d19d91d39",
+  "sourceCommit": "5dbde74124f69fb5dd0a0e33d1f97bb5e06008d6",
   "sourceRef": "main",
   "skillsCount": 87,
   "totalSkillDirectories": 87,
