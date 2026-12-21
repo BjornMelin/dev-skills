@@ -1,0 +1,6 @@
+interface:
+  display_name: "Improve Codebase Architecture (BRM)"
+  short_description: "Find and explore architecture improvements"
+  default_prompt: "Use $improve-codebase-architecture-brm to scan this codebase for deepening opportunities and report ranked candidates in chat."
+policy:
+  allow_implicit_invocation: false
