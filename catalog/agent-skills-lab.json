@@ -1,8 +1,8 @@
 {
   "schemaVersion": "agent_skills_lab_catalog.v1",
-  "generatedAt": "2026-12-21T19:22:20.915177821Z",
+  "generatedAt": "2026-12-21T20:16:26.226265666Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "1af139e81ff8f9b073bf96a2c61300f8e6cc4af7",
+  "sourceCommit": "cd0ba2e892e11c2973f10df7bd34152d19d91d39",
   "sourceRef": "main",
   "skillsCount": 87,
   "totalSkillDirectories": 87,
@@ -842,7 +842,7 @@
     {
       "name": "code-review-brm",
       "slug": "code-review-brm",
-      "description": "Review changes since a commit/branch/tag for repo-standards and spec match. For \\\"review since X\\\", branch, PR or WIP reviews.",
+      "description": "Review changes since a commit/branch/tag for repo-standards and spec match. For \"review since X\", branch, PR or WIP reviews.",
       "path": "skills/code-review-brm",
       "skillMdPath": "skills/code-review-brm/SKILL.md",
       "sourceUrls": {
@@ -3440,7 +3440,7 @@
     {
       "name": "shadcn",
       "slug": "shadcn",
-      "description": "Manage shadcn/ui components: add, search, fix, style and compose, with registry and component docs. Applies to any project with a components.json. Triggers on \\\"shadcn init\\\" or a --preset code.",
+      "description": "Manage shadcn/ui components: add, search, fix, style and compose, with registry and component docs. Applies to any project with a components.json. Triggers on \"shadcn init\" or a --preset code.",
       "path": "skills/shadcn",
       "skillMdPath": "skills/shadcn/SKILL.md",
       "sourceUrls": {
