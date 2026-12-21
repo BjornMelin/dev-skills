@@ -1,11 +1,11 @@
 {
   "schemaVersion": "agent_skills_lab_catalog.v1",
-  "generatedAt": "2026-10-15T18:55:04.858009339Z",
+  "generatedAt": "2026-12-21T19:09:01.962628902Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "5e078082bcc4db1af8964c5337b1fe441a1b554f",
+  "sourceCommit": "1a348c9ece7d08a4dd37abc6d97e4aecafff1a23",
   "sourceRef": "main",
-  "skillsCount": 84,
-  "totalSkillDirectories": 84,
+  "skillsCount": 85,
+  "totalSkillDirectories": 85,
   "installCommands": {
     "list": "npx skills add BjornMelin/dev-skills --list",
     "installAllCodex": "npx skills add BjornMelin/dev-skills --skill '*' -a codex",
@@ -794,7 +794,7 @@
     {
       "name": "code-quality",
       "slug": "code-quality",
-      "description": "Implement, fix, simplify, refactor, or review code with evidence-based reuse, clear ownership, precise types, focused tests, and removal of accidental complexity. Use for substantive code changes and code-quality reviews. Skip prose-only, generated-only, dependency-only, or purely mechanical edits.",
+      "description": "Implement, fix, simplify, refactor, or review substantive code with evidence-based reuse, clear ownership, precise types, focused tests, and minimal complexity.",
       "path": "skills/code-quality",
       "skillMdPath": "skills/code-quality/SKILL.md",
       "sourceUrls": {
@@ -835,6 +835,54 @@
       },
       "package": {
         "path": "skills/dist/code-quality.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "code-review-brm",
+      "slug": "code-review-brm",
+      "description": "Review changes since a commit/branch/tag for repo-standards and spec match. For \\\"review since X\\\", branch, PR or WIP reviews.",
+      "path": "skills/code-review-brm",
+      "skillMdPath": "skills/code-review-brm/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/code-review-brm",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/code-review-brm/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill code-review-brm -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill code-review-brm -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill code-review-brm"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_agents"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_references",
+        "missing_scripts"
+      ],
+      "resources": {
+        "references": 0,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 1,
+        "total": 1
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/code-review-brm.skill",
         "present": false,
         "rejected": false
       }
