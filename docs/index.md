@@ -5,6 +5,8 @@ skill-authoring systems added to this repository:
 
 - [Code Quality](../skills/code-quality/SKILL.md): scoped implementation and
   review with reuse, precise contracts, proportional verification, and simplification.
+- [Code Review (BRM)](../skills/code-review-brm/SKILL.md): read-only review of
+  changes since a fixed point against repo standards and the originating spec.
 - [Codex Utils](../skills/codex-utils/SKILL.md): session-aware tool discovery,
   safe parallel reads, clarification, and source verification.
 - [Docs Cleaner](../skills/docs-cleaner/SKILL.md): post-change documentation

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review (BRM)"
+  short_description: "Review a diff on standards and spec"
+  default_prompt: "Use $code-review-brm to review the changes since a commit, branch, or tag against this repo's standards and the originating spec."
