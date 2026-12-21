@@ -1,3 +1,4 @@
 interface:
   display_name: "Codebase Design (BRM)"
   short_description: "Vocabulary for deep-module design"
+  default_prompt: "Use $codebase-design-brm to design or restructure modules with deep interfaces, deliberate seam placement, and testability through the interface."
