@@ -4648,19 +4648,11 @@ fn strip_yaml_inline_comment(value: &str) -> &str {
             quote = Some(character);
             continue;
         }
-        if character == '#' && preceding_character_is_whitespace(value, index) {
+        if character == '#' && (index == 0 || value[..index].ends_with(char::is_whitespace)) {
             return &value[..index];
         }
     }
     value
-}
-
-fn preceding_character_is_whitespace(value: &str, index: usize) -> bool {
-    index == 0
-        || value[..index]
-            .chars()
-            .last()
-            .is_some_and(char::is_whitespace)
 }
 
 fn collect_frontmatter_block(lines: &[&str], index: &mut usize, folded: bool) -> String {
@@ -4706,15 +4698,11 @@ fn collect_frontmatter_sequence(lines: &[&str], index: &mut usize) -> Vec<String
 
 fn clean_frontmatter_scalar(value: &str) -> String {
     let value = strip_yaml_inline_comment(value.trim()).trim();
-    let value = if value.len() >= 2
-        && ((value.starts_with('"') && value.ends_with('"'))
-            || (value.starts_with('\'') && value.ends_with('\'')))
-    {
-        &value[1..value.len() - 1]
-    } else {
-        strip_yaml_inline_comment(value)
-    };
-    value.trim().to_string()
+    if !matches!(value.as_bytes(), [b'"', .., b'"'] | [b'\'', .., b'\'']) {
+        return value.to_string();
+    }
+    serde_yaml_ng::from_str::<String>(value)
+        .unwrap_or_else(|_| value[1..value.len() - 1].trim().to_string())
 }
 
 fn read_optional_catalog_text(
@@ -7947,6 +7935,15 @@ mod tests {
                 failure_interpretation: "fixture failure".to_string(),
             }],
         }
+    }
+
+    #[test]
+    fn frontmatter_scalar_decodes_yaml_quoted_escapes() {
+        assert_eq!(clean_frontmatter_scalar(r#""a \"b\" \\""#), r#"a "b" \"#);
+        assert_eq!(clean_frontmatter_scalar(r#""a\n""#), "a\n");
+        assert_eq!(clean_frontmatter_scalar("'it''s'"), "it's");
+        assert_eq!(clean_frontmatter_scalar("'plain quoted'"), "plain quoted");
+        assert_eq!(clean_frontmatter_scalar(r"a\b # note"), r"a\b");
     }
 
     #[test]
