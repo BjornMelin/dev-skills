@@ -7,10 +7,14 @@ skill-authoring systems added to this repository:
   review with reuse, precise contracts, proportional verification, and simplification.
 - [Code Review (BRM)](../skills/code-review-brm/SKILL.md): read-only review of
   changes since a fixed point against repo standards and the originating spec.
+- [Codebase Design (BRM)](../skills/codebase-design-brm/SKILL.md): deep-module
+  design vocabulary for interfaces, seams, adapters, and testability.
 - [Codex Utils](../skills/codex-utils/SKILL.md): session-aware tool discovery,
   safe parallel reads, clarification, and source verification.
 - [Docs Cleaner](../skills/docs-cleaner/SKILL.md): post-change documentation
   governance and evidence-preserving consolidation.
+- [Improve Codebase Architecture (BRM)](../skills/improve-codebase-architecture-brm/SKILL.md):
+  explicit-only, read-only scan for ranked deepening opportunities.
 - `codex-research`: Rust CLI for evidence-first research helpers.
 - `codex-dev`: current CLI for local task capsule lifecycle, structured
   evidence, subspawn plan/outcome/synthesis capture, repo-native policy gates,

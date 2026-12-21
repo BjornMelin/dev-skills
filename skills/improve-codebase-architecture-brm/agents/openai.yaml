@@ -1,0 +1,5 @@
+interface:
+  display_name: "Improve Codebase Architecture (BRM)"
+  short_description: "Find and explore architecture improvements"
+policy:
+  allow_implicit_invocation: false
