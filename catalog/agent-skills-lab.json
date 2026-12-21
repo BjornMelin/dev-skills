@@ -1,11 +1,11 @@
 {
   "schemaVersion": "agent_skills_lab_catalog.v1",
-  "generatedAt": "2026-12-21T19:09:01.962628902Z",
+  "generatedAt": "2026-12-21T19:22:20.915177821Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "1a348c9ece7d08a4dd37abc6d97e4aecafff1a23",
+  "sourceCommit": "1af139e81ff8f9b073bf96a2c61300f8e6cc4af7",
   "sourceRef": "main",
-  "skillsCount": 85,
-  "totalSkillDirectories": 85,
+  "skillsCount": 87,
+  "totalSkillDirectories": 87,
   "installCommands": {
     "list": "npx skills add BjornMelin/dev-skills --list",
     "installAllCodex": "npx skills add BjornMelin/dev-skills --skill '*' -a codex",
@@ -883,6 +883,54 @@
       },
       "package": {
         "path": "skills/dist/code-review-brm.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "codebase-design-brm",
+      "slug": "codebase-design-brm",
+      "description": "Deep-module design vocabulary (module, interface, depth, seam, adapter). For designing interfaces, placing seams, improving testability.",
+      "path": "skills/codebase-design-brm",
+      "skillMdPath": "skills/codebase-design-brm/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/codebase-design-brm",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/codebase-design-brm/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill codebase-design-brm -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill codebase-design-brm -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill codebase-design-brm"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_agents"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_references",
+        "missing_scripts"
+      ],
+      "resources": {
+        "references": 0,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 1,
+        "total": 1
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/codebase-design-brm.skill",
         "present": false,
         "rejected": false
       }
@@ -2106,6 +2154,54 @@
       },
       "package": {
         "path": "skills/dist/gsap.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "improve-codebase-architecture-brm",
+      "slug": "improve-codebase-architecture-brm",
+      "description": "Scan a codebase for deepening opportunities (shallow modules to deep) and report ranked candidates in chat.",
+      "path": "skills/improve-codebase-architecture-brm",
+      "skillMdPath": "skills/improve-codebase-architecture-brm/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/improve-codebase-architecture-brm",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/improve-codebase-architecture-brm/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill improve-codebase-architecture-brm -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill improve-codebase-architecture-brm -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill improve-codebase-architecture-brm"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_agents"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_references",
+        "missing_scripts"
+      ],
+      "resources": {
+        "references": 0,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 1,
+        "total": 1
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/improve-codebase-architecture-brm.skill",
         "present": false,
         "rejected": false
       }
