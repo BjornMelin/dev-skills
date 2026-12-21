@@ -4702,9 +4702,7 @@ fn clean_frontmatter_scalar(value: &str) -> String {
         return value.to_string();
     }
     serde_yaml_ng::from_str::<String>(value)
-        .unwrap_or_else(|_| value[1..value.len() - 1].to_string())
-        .trim()
-        .to_string()
+        .unwrap_or_else(|_| value[1..value.len() - 1].trim().to_string())
 }
 
 fn read_optional_catalog_text(
@@ -7942,6 +7940,7 @@ mod tests {
     #[test]
     fn frontmatter_scalar_decodes_yaml_quoted_escapes() {
         assert_eq!(clean_frontmatter_scalar(r#""a \"b\" \\""#), r#"a "b" \"#);
+        assert_eq!(clean_frontmatter_scalar(r#""a\n""#), "a\n");
         assert_eq!(clean_frontmatter_scalar("'it''s'"), "it's");
         assert_eq!(clean_frontmatter_scalar("'plain quoted'"), "plain quoted");
         assert_eq!(clean_frontmatter_scalar(r"a\b # note"), r"a\b");
