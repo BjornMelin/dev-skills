@@ -4485,13 +4485,7 @@ fn parse_metadata_companion_skills(lines: &[&str], index: &mut usize) -> Vec<Str
             } else {
                 let inline = strip_yaml_inline_comment(rest).trim();
                 if inline.starts_with('[') && inline.ends_with(']') {
-                    companions = inline
-                        .trim_start_matches('[')
-                        .trim_end_matches(']')
-                        .split(',')
-                        .map(clean_frontmatter_scalar)
-                        .filter(|value| !value.is_empty())
-                        .collect();
+                    companions = parse_inline_frontmatter_list(inline);
                 } else {
                     companions.push(clean_frontmatter_scalar(inline));
                 }
@@ -4615,17 +4609,28 @@ fn parse_frontmatter_list(value: &str, lines: &[&str], index: &mut usize) -> Vec
     }
     let value = strip_yaml_inline_comment(value.trim()).trim();
     if value.starts_with('[') && value.ends_with(']') {
-        return value
-            .trim_start_matches('[')
-            .trim_end_matches(']')
-            .split(',')
-            .map(clean_frontmatter_scalar)
-            .filter(|value| !value.is_empty())
-            .collect();
+        return parse_inline_frontmatter_list(value);
     }
     vec![clean_frontmatter_scalar(value)]
         .into_iter()
         .filter(|value| !value.is_empty())
+        .collect()
+}
+
+/// Parses an inline `[a, "b, c"]` list as a YAML flow sequence so commas inside
+/// quoted items survive. Input YAML rejects keeps the lenient comma split.
+fn parse_inline_frontmatter_list(value: &str) -> Vec<String> {
+    serde_yaml_ng::from_str::<Vec<String>>(value)
+        .unwrap_or_else(|_| {
+            value
+                .trim_start_matches('[')
+                .trim_end_matches(']')
+                .split(',')
+                .map(clean_frontmatter_scalar)
+                .collect()
+        })
+        .into_iter()
+        .filter(|item| !item.is_empty())
         .collect()
 }
 
@@ -7944,6 +7949,17 @@ mod tests {
         assert_eq!(clean_frontmatter_scalar("'it''s'"), "it's");
         assert_eq!(clean_frontmatter_scalar("'plain quoted'"), "plain quoted");
         assert_eq!(clean_frontmatter_scalar(r"a\b # note"), r"a\b");
+    }
+
+    #[test]
+    fn inline_frontmatter_list_keeps_commas_inside_quoted_items() {
+        let list = |value: &str| parse_frontmatter_list(value, &[], &mut 0);
+        assert_eq!(
+            list(r#"[Read, "Bash(git log, git diff)", 'a, b']"#),
+            ["Read", "Bash(git log, git diff)", "a, b"]
+        );
+        assert_eq!(list("[a, b] # note"), ["a", "b"]);
+        assert_eq!(list("[a, , b]"), ["a", "b"]);
     }
 
     #[test]
