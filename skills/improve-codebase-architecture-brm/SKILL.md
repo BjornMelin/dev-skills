@@ -1,7 +1,6 @@
 ---
 name: improve-codebase-architecture-brm
 description: "Scan a codebase for deepening opportunities (shallow modules to deep) and report ranked candidates in chat."
-disable-model-invocation: true
 ---
 
 # Improve Codebase Architecture
