@@ -1,0 +1,9 @@
+Origin: https://github.com/coreyhaines31/marketingskills, skills/ads,
+at commit 52e78c716af775e50b80f72025413872aa0b09b5.
+Copyright (c) 2025 Corey Haines. Licensed under the MIT License; see LICENSE.
+
+Modified for this repository: the frontmatter description was shortened;
+references to other skills were removed or reworded, and links to the
+customer-research and obviously-awesome skills became plain skill names so the
+skill stays self-contained; the product-marketing context lookup was reworded
+to read the project's own docs; the upstream evals/ folder is not included.

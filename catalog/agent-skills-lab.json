@@ -1,17 +1,67 @@
 {
   "schemaVersion": "agent_skills_lab_catalog.v1",
-  "generatedAt": "2026-12-21T20:32:13.105010995Z",
+  "generatedAt": "2026-12-28T01:43:18.023220406Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "5dbde74124f69fb5dd0a0e33d1f97bb5e06008d6",
+  "sourceCommit": "a5a4c3d613778c13ec83a84def11e020d41c3db5",
   "sourceRef": "main",
-  "skillsCount": 87,
-  "totalSkillDirectories": 87,
+  "skillsCount": 96,
+  "totalSkillDirectories": 96,
   "installCommands": {
     "list": "npx skills add BjornMelin/dev-skills --list",
     "installAllCodex": "npx skills add BjornMelin/dev-skills --skill '*' -a codex",
     "installAllAgents": "npx skills add BjornMelin/dev-skills --all"
   },
   "skills": [
+    {
+      "name": "ads",
+      "slug": "ads",
+      "description": "Plan, run or audit paid ads (Google, Meta, LinkedIn, ChatGPT): channel, budget, CPA, kill or keep.",
+      "path": "skills/ads",
+      "skillMdPath": "skills/ads/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/ads",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/ads/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill ads -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill ads -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill ads"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 17,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 17
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/ads.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
     {
       "name": "agents-md-maintainer",
       "slug": "agents-md-maintainer",
@@ -202,6 +252,56 @@
       },
       "package": {
         "path": "skills/dist/ai-sdk-ui.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "ai-seo",
+      "slug": "ai-seo",
+      "description": "Get cited by AI answers (ChatGPT, Perplexity, AI Overviews): AEO/GEO, llms.txt, agent-readable pages.",
+      "path": "skills/ai-seo",
+      "skillMdPath": "skills/ai-seo/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/ai-seo",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/ai-seo/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill ai-seo -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill ai-seo -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill ai-seo"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "has_scripts",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 17,
+        "scripts": 1,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 18
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/ai-seo.skill",
         "present": false,
         "rejected": false
       }
@@ -1130,6 +1230,56 @@
       }
     },
     {
+      "name": "cold-email",
+      "slug": "cold-email",
+      "description": "B2B cold outbound: emails, follow-ups, replies, LinkedIn steps, sending domains, deliverability.",
+      "path": "skills/cold-email",
+      "skillMdPath": "skills/cold-email/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/cold-email",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/cold-email/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill cold-email -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill cold-email -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill cold-email"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 13,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 13
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/cold-email.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
       "name": "commit",
       "slug": "commit",
       "description": "Stage + commit changes in semantic + reviewablegroups. Use when user wants to commit changes, organize commits, or clean up a branch before pushing.",
@@ -1417,6 +1567,54 @@
       },
       "package": {
         "path": "skills/dist/convex-feature-spec.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "customer-research",
+      "slug": "customer-research",
+      "description": "Run or synthesize customer research: interviews, surveys, review and Reddit mining, personas, JTBD.",
+      "path": "skills/customer-research",
+      "skillMdPath": "skills/customer-research/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/customer-research",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/customer-research/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill customer-research -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill customer-research -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill customer-research"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 2,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 2
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/customer-research.skill",
         "present": false,
         "rejected": false
       }
@@ -2207,6 +2405,57 @@
       }
     },
     {
+      "name": "improve-retention",
+      "slug": "improve-retention",
+      "description": "Diagnose churn, activation and onboarding drop-off with B=MAP: motivation, ability, prompt.",
+      "license": "MIT",
+      "path": "skills/improve-retention",
+      "skillMdPath": "skills/improve-retention/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/improve-retention",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/improve-retention/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill improve-retention -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill improve-retention -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill improve-retention"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 7,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 7
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/improve-retention.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
       "name": "improve-ui",
       "slug": "improve-ui",
       "description": "Read-only design-system drift audit: compare an implementation against its own documented design contract, prove each deviation, and plan verified refinements without replacing product identity. Scope is system consistency only -- it deliberately excludes accessibility, semantics, and copy, so it is not a general UI review. Use when asking whether a surface has drifted from the design system. For a holistic cross-discipline interface review use better-interface.",
@@ -2351,6 +2600,108 @@
       },
       "package": {
         "path": "skills/dist/langgraph-multiagent.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "mom-test",
+      "slug": "mom-test",
+      "description": "Customer interview questions and validation: real demand vs politeness, who to ask, why people buy or leave.",
+      "license": "MIT",
+      "path": "skills/mom-test",
+      "skillMdPath": "skills/mom-test/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/mom-test",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/mom-test/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill mom-test -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill mom-test -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill mom-test"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 6,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 6
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/mom-test.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "monetizing-innovation",
+      "slug": "monetizing-innovation",
+      "description": "Pricing and packaging from willingness to pay: segments, tiers, freemium vs trial, price increases.",
+      "license": "MIT",
+      "path": "skills/monetizing-innovation",
+      "skillMdPath": "skills/monetizing-innovation/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/monetizing-innovation",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/monetizing-innovation/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill monetizing-innovation -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill monetizing-innovation -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill monetizing-innovation"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 5,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 5
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/monetizing-innovation.skill",
         "present": false,
         "rejected": false
       }
@@ -2543,6 +2894,57 @@
       },
       "package": {
         "path": "skills/dist/notebook-ml-architect.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "obviously-awesome",
+      "slug": "obviously-awesome",
+      "description": "Product positioning: competitive alternatives, unique value, best-fit customers, market category.",
+      "license": "MIT",
+      "path": "skills/obviously-awesome",
+      "skillMdPath": "skills/obviously-awesome/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/obviously-awesome",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/obviously-awesome/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill obviously-awesome -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill obviously-awesome -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill obviously-awesome"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 8,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 8
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/obviously-awesome.skill",
         "present": false,
         "rejected": false
       }
@@ -4021,6 +4423,57 @@
       },
       "package": {
         "path": "skills/dist/technical-writing.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "top-design",
+      "slug": "top-design",
+      "description": "Awwwards-level marketing sites: dramatic type, art direction, cinematic scroll, performant motion.",
+      "license": "MIT",
+      "path": "skills/top-design",
+      "skillMdPath": "skills/top-design/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/top-design",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/top-design/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill top-design -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill top-design -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill top-design"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "missing_scripts",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 5,
+        "scripts": 0,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 5
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/top-design.skill",
         "present": false,
         "rejected": false
       }
