@@ -1,11 +1,11 @@
 {
   "schemaVersion": "agent_skills_lab_catalog.v1",
-  "generatedAt": "2026-12-28T01:43:18.023220406Z",
+  "generatedAt": "2026-12-21T20:32:13.105010995Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "a5a4c3d613778c13ec83a84def11e020d41c3db5",
+  "sourceCommit": "c62c5e4cd4cee7033ecd3f64d3c9667f52a8115c",
   "sourceRef": "main",
-  "skillsCount": 96,
-  "totalSkillDirectories": 96,
+  "skillsCount": 97,
+  "totalSkillDirectories": 97,
   "installCommands": {
     "list": "npx skills add BjornMelin/dev-skills --list",
     "installAllCodex": "npx skills add BjornMelin/dev-skills --skill '*' -a codex",
@@ -3138,6 +3138,56 @@
       },
       "package": {
         "path": "skills/dist/pre-mortem.skill",
+        "present": false,
+        "rejected": false
+      }
+    },
+    {
+      "name": "prompt-library",
+      "slug": "prompt-library",
+      "description": "Use when the user wants to search, pull, add, or grow their saved prompt library (\"my prompt DB\", \"save these prompts\", \"find a prompt for X\"). Hybrid full-text + semantic search and duplicate-checked ingest over Cloudflare D1 + Vectorize v2.",
+      "path": "skills/prompt-library",
+      "skillMdPath": "skills/prompt-library/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/prompt-library",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/prompt-library/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill prompt-library -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill prompt-library -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill prompt-library"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "has_scripts",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package",
+        "no_assets_templates_or_agents"
+      ],
+      "resources": {
+        "references": 2,
+        "scripts": 5,
+        "assets": 0,
+        "templates": 0,
+        "agents": 0,
+        "total": 7
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/prompt-library.skill",
         "present": false,
         "rejected": false
       }

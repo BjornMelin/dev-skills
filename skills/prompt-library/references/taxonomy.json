@@ -1,0 +1,685 @@
+{
+  "version": 1,
+  "categories": {
+    "coding": "Code generation, architecture, refactoring, debugging, testing, code quality, performance, CI, security, dependencies, maintenance, launch checks",
+    "agent-ops": "Agent setup, AGENTS.md/CLAUDE.md, subagents, orchestration, loops, workflows, hooks, memory, skills, agent cost/usage",
+    "design-ui": "Design, UI, frontend, UX, animation, accessibility",
+    "writing": "Writing, editing, copywriting, docs, technical writing, summarization",
+    "research": "Research, analysis, synthesis, fact-checking, deep research, math/proofs",
+    "product-strategy": "Product, strategy, startup, growth, marketing, content, SEO, business, sales, UGC",
+    "prompt-engineering": "Prompting techniques, meta-prompts, prompt templates, evals, system prompts, model behavior rules",
+    "visual-media": "Image, video, motion design, 3D/Blender/Three.js visuals, photography",
+    "data-ml": "Data, ML, SQL, analytics, spreadsheets, science",
+    "productivity": "Planning, personal, learning, career, finance, life/computer organization, decisions",
+    "personas": "Agent roster / role persona setups (e.g. the @Av1dlive agent-team roster)",
+    "reference": "Curated links, resources, link-pointer stubs"
+  },
+  "category_aliases": {
+    "code": "coding",
+    "code-quality": "coding",
+    "performance": "coding",
+    "ci": "coding",
+    "testing": "coding",
+    "security": "coding",
+    "maintenance": "coding",
+    "modern-tooling": "coding",
+    "shipping": "coding",
+    "architecture": "coding",
+    "migration": "coding",
+    "reliability": "coding",
+    "code-review": "coding",
+    "review": "coding",
+    "observability": "coding",
+    "debugging": "coding",
+    "dependencies": "coding",
+    "build": "coding",
+    "release": "coding",
+    "repo-hygiene": "coding",
+    "data-integrity": "coding",
+    "system-design": "coding",
+    "launch": "coding",
+    "refactor": "coding",
+    "devops": "coding",
+    "agent-setup": "agent-ops",
+    "agents": "agent-ops",
+    "agent-config": "agent-ops",
+    "workflow": "agent-ops",
+    "orchestration": "agent-ops",
+    "automation": "agent-ops",
+    "agent-tooling": "agent-ops",
+    "agent-ready": "agent-ops",
+    "coding-agent": "agent-ops",
+    "coding-agents": "agent-ops",
+    "cost": "agent-ops",
+    "subagents": "agent-ops",
+    "skills": "agent-ops",
+    "memory": "agent-ops",
+    "playbook": "agent-ops",
+    "design": "design-ui",
+    "ui": "design-ui",
+    "frontend": "design-ui",
+    "ux": "design-ui",
+    "animation": "design-ui",
+    "content": "product-strategy",
+    "seo": "product-strategy",
+    "business": "product-strategy",
+    "sales": "product-strategy",
+    "marketing": "product-strategy",
+    "product": "product-strategy",
+    "strategy": "product-strategy",
+    "growth": "product-strategy",
+    "prompting": "prompt-engineering",
+    "evals": "prompt-engineering",
+    "instructions": "prompt-engineering",
+    "system-prompt": "prompt-engineering",
+    "image": "visual-media",
+    "video": "visual-media",
+    "audio": "visual-media",
+    "data": "data-ml",
+    "ml": "data-ml",
+    "sql": "data-ml",
+    "analytics": "data-ml",
+    "planning": "productivity",
+    "personal": "productivity",
+    "learning": "productivity",
+    "career": "productivity",
+    "finance": "productivity",
+    "troubleshooting": "productivity",
+    "general": "productivity",
+    "audit": "productivity",
+    "cost-and-performance": "coding",
+    "experimental": "coding",
+    "roster": "personas",
+    "persona": "personas"
+  },
+  "kinds": [
+    "prompt",
+    "snippet",
+    "persona",
+    "checklist",
+    "reference"
+  ],
+  "target_tools": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "chatgpt",
+    "grok",
+    "gemini",
+    "image",
+    "video",
+    "generic"
+  ],
+  "noise_tags": [
+    "x-bookmark",
+    "bookmark",
+    "bookmarks",
+    "link",
+    "tweet",
+    "thread",
+    "short-prompt",
+    "effort-small",
+    "effort-medium",
+    "effort-large",
+    "effort",
+    "detailed",
+    "image",
+    "voidzero",
+    "official-prompt-pack",
+    "follow-up",
+    "experimental"
+  ],
+  "max_tags": 6,
+  "tags": {
+    "agent-team": [
+      "roster",
+      "agent-teams",
+      "team-setup",
+      "custom-agent"
+    ],
+    "finance": [],
+    "revenue": [],
+    "operations": [],
+    "communications": [
+      "communication"
+    ],
+    "practice": [],
+    "life": [],
+    "build": [
+      "rebuild"
+    ],
+    "performance": [
+      "speed",
+      "latency",
+      "optimization",
+      "10x",
+      "profiling",
+      "benchmark",
+      "compute",
+      "cpu",
+      "ram",
+      "perf-kit-page",
+      "perf-kit-server",
+      "perf-kit-worker"
+    ],
+    "loop": [
+      "loops",
+      "agent-loop",
+      "sparring",
+      "compost"
+    ],
+    "claude-code": [
+      "claude",
+      "claude-md",
+      "claude-internal",
+      "claude-projects"
+    ],
+    "agents-md": [
+      "agent-rules",
+      "rules",
+      "instructions",
+      "custom-instructions",
+      "ai-habits"
+    ],
+    "audit": [
+      "history-audit",
+      "test-audit",
+      "claude-review"
+    ],
+    "codex": [],
+    "agents": [
+      "ai-agents",
+      "bots",
+      "agent-setup",
+      "coding-agent",
+      "agent-ready",
+      "chat"
+    ],
+    "ui": [
+      "frontend",
+      "ux",
+      "polish",
+      "layout-shift",
+      "skeletons",
+      "fonts",
+      "design-system",
+      "mobile",
+      "keyboard"
+    ],
+    "prompting": [
+      "template",
+      "templates",
+      "suffix",
+      "prompt-chaining",
+      "role",
+      "task-brief"
+    ],
+    "cleanup": [
+      "disk-space",
+      "disk",
+      "disk-cleanup",
+      "organization",
+      "repo-hygiene",
+      "file-size",
+      "experiments"
+    ],
+    "engineering": [],
+    "testing": [
+      "tests",
+      "qa",
+      "e2e",
+      "test-suite",
+      "test-cleanup",
+      "flaky",
+      "flaky-tests",
+      "browser"
+    ],
+    "design": [
+      "visual",
+      "visuals",
+      "axiomatic-design",
+      "design-docs"
+    ],
+    "security": [
+      "auth",
+      "authorization",
+      "ssrf",
+      "privacy",
+      "rate-limiting",
+      "compliance",
+      "post-quantum",
+      "safety"
+    ],
+    "delusional": [
+      "ambition",
+      "rageprompt",
+      "100x"
+    ],
+    "planning": [
+      "roadmap",
+      "specs",
+      "spec",
+      "requirements",
+      "acceptance",
+      "acceptance-criteria",
+      "new-project",
+      "scope",
+      "deliverable"
+    ],
+    "subagents": [
+      "parallel-agents",
+      "explore",
+      "workers"
+    ],
+    "writing": [
+      "editing",
+      "rewriting",
+      "concise",
+      "directness",
+      "simplified-technical-english",
+      "ux-writing",
+      "translation",
+      "copy",
+      "summaries",
+      "summarize",
+      "reading",
+      "revision",
+      "creativity"
+    ],
+    "setup": [
+      "config",
+      "settings",
+      "commands"
+    ],
+    "ci": [
+      "github-actions",
+      "blacksmith",
+      "depot",
+      "release"
+    ],
+    "opus": [
+      "opus-5.6"
+    ],
+    "sonnet": [],
+    "haiku": [],
+    "fable": [],
+    "astra": [],
+    "sol": [
+      "gpt-5.6",
+      "gpt-6.1-sol",
+      "gpt-6-pro"
+    ],
+    "luna": [],
+    "kimi": [],
+    "cost": [
+      "usage",
+      "quota-burn",
+      "tokens",
+      "token-saving",
+      "context",
+      "context-window",
+      "context-management",
+      "model-routing",
+      "models",
+      "multi-model",
+      "routing"
+    ],
+    "grok-bot": [],
+    "evaluation": [
+      "evals",
+      "calibration",
+      "ablation"
+    ],
+    "claude-council": [
+      "council"
+    ],
+    "launch": [
+      "pre-launch"
+    ],
+    "marketing": [
+      "seo",
+      "ai-search",
+      "google",
+      "creators"
+    ],
+    "skills": [
+      "skill"
+    ],
+    "ugc": [
+      "captions"
+    ],
+    "architecture": [
+      "system-design",
+      "coupling",
+      "abstraction",
+      "dry",
+      "state-machines",
+      "adr",
+      "scaling",
+      "boundaries",
+      "boundary"
+    ],
+    "ask-first": [
+      "clarification",
+      "clarifying-questions",
+      "interview"
+    ],
+    "content": [
+      "blog",
+      "social",
+      "copywriting"
+    ],
+    "orchestration": [
+      "multi-agent",
+      "multiagent",
+      "agent-swarms",
+      "coordinator",
+      "conductor",
+      "dag",
+      "graph",
+      "parallel",
+      "parallelism",
+      "parallelize"
+    ],
+    "code-review": [
+      "review",
+      "pr-review",
+      "adversarial-review",
+      "adversarial",
+      "prs",
+      "pull-requests"
+    ],
+    "simplicity": [
+      "simplification",
+      "minimal-code",
+      "minimal-change",
+      "yagni",
+      "anti-overengineering",
+      "anti-ceremony",
+      "over-engineering",
+      "overbuilding",
+      "ponytail"
+    ],
+    "windows": [],
+    "macos": [
+      "laptop"
+    ],
+    "verification": [
+      "completion",
+      "feedback"
+    ],
+    "refactor": [
+      "legacy-code",
+      "dedupe",
+      "reuse",
+      "deletion-first",
+      "deslop"
+    ],
+    "slop": [
+      "anti-slop",
+      "comments"
+    ],
+    "dead-code": [],
+    "research": [
+      "market-research",
+      "fact-checking",
+      "competitors",
+      "analysis"
+    ],
+    "bundler": [
+      "rolldown",
+      "vite",
+      "vite-plus",
+      "vite-8",
+      "vite-dedupe",
+      "vite-optimize-deps",
+      "vite-warmup",
+      "bundled-dev",
+      "chunk-import-map",
+      "inline-chunks",
+      "manual-code-splitting",
+      "tree-shaking",
+      "bundle-size",
+      "bundle-analyzer",
+      "lazy-barrel",
+      "lightning-css",
+      "css",
+      "void",
+      "void-deploy",
+      "vp-create",
+      "vp-pack",
+      "setup-vp",
+      "vp-run-cache",
+      "remote-cache",
+      "native-magic-string",
+      "rolldown-build-report",
+      "rolldown-hook-filters",
+      "vite-plus-migrate"
+    ],
+    "vitest": [
+      "vitest-5",
+      "vitest-browser",
+      "vitest-changed",
+      "vitest-dir",
+      "vitest-doctor",
+      "vitest-file-parallelism",
+      "vitest-imports",
+      "vitest-phases",
+      "vitest-selective-isolation",
+      "vitest-sharding"
+    ],
+    "lint-tooling": [
+      "oxc",
+      "oxlint",
+      "oxfmt",
+      "oxlint-guardrails",
+      "oxlint-import-boundary",
+      "lint",
+      "tsrs",
+      "tsrs-check",
+      "tsrs-lint",
+      "modern-tooling",
+      "drop-nvm-tsx",
+      "vp-staged",
+      "git-hooks"
+    ],
+    "read-only": [],
+    "goal": [
+      "goals",
+      "persistent",
+      "long-running",
+      "autonomous",
+      "continuation",
+      "autonomy"
+    ],
+    "coding": [
+      "typescript",
+      "react",
+      "react-compiler",
+      "file-edits",
+      "naming",
+      "types",
+      "karpathy",
+      "scripts"
+    ],
+    "career": [],
+    "memory": [
+      "codebase-memory",
+      "knowledge-base",
+      "knowledge-graph",
+      "sessions",
+      "session",
+      "history",
+      "codebase-map"
+    ],
+    "migration": [],
+    "shipping": [
+      "handoff",
+      "progress",
+      "reporting"
+    ],
+    "productivity": [
+      "focus",
+      "adhd",
+      "routine",
+      "weekly",
+      "calendar",
+      "personal-os"
+    ],
+    "game-dev": [
+      "blender",
+      "threejs"
+    ],
+    "chinese": [],
+    "japanese": [],
+    "video": [
+      "video-analysis",
+      "motion-design",
+      "animation"
+    ],
+    "imagegen": [
+      "generation"
+    ],
+    "gemini": [],
+    "chatgpt": [],
+    "people": [
+      "chief-of-staff",
+      "inbox",
+      "email",
+      "messages"
+    ],
+    "debugging": [
+      "bugs",
+      "errors",
+      "troubleshooting",
+      "post-mortem"
+    ],
+    "database": [
+      "indexes",
+      "pagination",
+      "data-model",
+      "ids",
+      "concurrency",
+      "idempotency",
+      "money",
+      "dates",
+      "timezones",
+      "backups"
+    ],
+    "observability": [
+      "logging",
+      "tracing",
+      "opentelemetry",
+      "monitoring"
+    ],
+    "dependencies": [],
+    "github": [
+      "issues",
+      "tickets",
+      "triage"
+    ],
+    "guardrails": [
+      "reward-hacking",
+      "ratchet",
+      "hooks",
+      "golden-paths",
+      "agent-ergonomics",
+      "ax",
+      "dx"
+    ],
+    "checklist": [],
+    "legal": [],
+    "founder": [
+      "one-person-company",
+      "business",
+      "product",
+      "sales",
+      "prospecting",
+      "paywall",
+      "decisions"
+    ],
+    "learning": [],
+    "personal": [
+      "personalization",
+      "preferences"
+    ],
+    "automation": [
+      "scheduled",
+      "webhooks",
+      "tmux"
+    ],
+    "documentation": [
+      "docs"
+    ],
+    "slides": [],
+    "spreadsheets": [
+      "analytics"
+    ],
+    "meetings": [],
+    "network": [
+      "wifi",
+      "docker",
+      "cloudflare",
+      "caching"
+    ],
+    "accessibility": [],
+    "system-prompt": [],
+    "formal-verification": [
+      "contract",
+      "state"
+    ],
+    "math": [
+      "scientific-method",
+      "first-principles",
+      "problem-solving",
+      "reasoning"
+    ],
+    "mcp": [
+      "tool-calls",
+      "tooling",
+      "harness",
+      "pstack",
+      "beads",
+      "t3-code"
+    ],
+    "reliability": [
+      "agent-reliability",
+      "retries",
+      "timeouts",
+      "reachability",
+      "load-testing",
+      "lighthouse",
+      "async"
+    ],
+    "code-quality": [
+      "complexity",
+      "defensive-code",
+      "payloads",
+      "maintenance"
+    ],
+    "workflow": [],
+    "review-loop": [
+      "retrospective"
+    ],
+    "persona": [],
+    "playbook": [],
+    "sdlc": [],
+    "semantic-search": [
+      "indexing"
+    ],
+    "briefs": [],
+    "advisor": [],
+    "hallucination": [],
+    "edge-cases": [],
+    "assumptions": [],
+    "workspace": [
+      "projects"
+    ],
+    "open-source": [],
+    "cross-platform": [],
+    "jev": [],
+    "amazon-ergo": [],
+    "agent-config": [],
+    "quality": []
+  }
+}
