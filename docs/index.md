@@ -42,6 +42,9 @@ skill-authoring systems added to this repository:
   Overview, Evidence, Subagents, PR, PR Agent, Validation, and Help panels.
 - `deep-researcher`: skill and Focused Six subagent pack for deep cited
   research.
+- [Prompt Library](../skills/prompt-library/SKILL.md): hybrid full-text and semantic
+  search, verbatim prompt retrieval, and duplicate-checked ingest for a personal
+  prompt library stored in Cloudflare D1 and Vectorize v2.
 - `parallel-cli`: consolidated skill for Parallel web data work (URL
   extraction, deep research, enrichment, entity discovery, memory recall,
   web monitoring) that routes general search to the parallel-search MCP
