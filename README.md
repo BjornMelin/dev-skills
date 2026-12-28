@@ -291,10 +291,12 @@ for local development and validation commands.
 
 | Skill | Description | Source |
 | --- | --- | --- |
+| `ads` | Paid ads planning, execution, and audit across Google, Meta, LinkedIn, and ChatGPT: channel, budget, CPA, and kill-or-keep decisions. | [skills/ads/SKILL.md](skills/ads/SKILL.md) |
 | `agents-md-maintainer` | Durable `AGENTS.md` maintenance rules for deciding when repo guidance should change after implementation. | [skills/agents-md-maintainer/SKILL.md](skills/agents-md-maintainer/SKILL.md) |
 | `ai-sdk-agents` | AI SDK v6+ agents with `ToolLoopAgent`: loop control, dynamic tools, and agent workflows. | [skills/ai-sdk-agents/SKILL.md](skills/ai-sdk-agents/SKILL.md) |
 | `ai-sdk-core` | AI SDK Core: text/structured output, tools, MCP, embeddings/reranking, middleware, telemetry. | [skills/ai-sdk-core/SKILL.md](skills/ai-sdk-core/SKILL.md) |
 | `ai-sdk-ui` | Chat and generative UIs with AI SDK React (`useChat`, persistence, streaming, backends). | [skills/ai-sdk-ui/SKILL.md](skills/ai-sdk-ui/SKILL.md) |
+| `ai-seo` | Get cited in AI answers (ChatGPT, Perplexity, AI Overviews): AEO and GEO, llms.txt, and agent-readable pages. | [skills/ai-seo/SKILL.md](skills/ai-seo/SKILL.md) |
 | `autoreview` | Codex-only structured closeout review helper for local, branch, or commit diffs. | [skills/autoreview/SKILL.md](skills/autoreview/SKILL.md) |
 | `aws-architecture` | AWS architecture: service selection, boundaries, rollout, and verification. | [skills/aws-architecture/SKILL.md](skills/aws-architecture/SKILL.md) |
 | `batch-grill-with-docs` | Batch-grill a plan or design round by round with recommended answers and close-call scoring, capturing ADRs and a glossary via domain-modeling. | [skills/batch-grill-with-docs/SKILL.md](skills/batch-grill-with-docs/SKILL.md) |
@@ -314,12 +316,14 @@ for local development and validation commands.
 | `codex-review` | Independent gpt-5.6-sol code review via the Codex CLI: normal diff review or steerable adversarial review with structured JSON findings. | [skills/codex-review/SKILL.md](skills/codex-review/SKILL.md) |
 | `codex-sdk` | Codex SDK/CLI: JSONL threads, MCP, multi-agent orchestration, SQLite memory, sandbox patterns. | [skills/codex-sdk/SKILL.md](skills/codex-sdk/SKILL.md) |
 | `codex-utils` | Session-aware tool discovery, safe parallel reads, clarification, image inspection, and source verification. | [skills/codex-utils/SKILL.md](skills/codex-utils/SKILL.md) |
+| `cold-email` | B2B cold outbound: emails, follow-ups, replies, LinkedIn steps, sending domains, and deliverability. | [skills/cold-email/SKILL.md](skills/cold-email/SKILL.md) |
 | `commit` | Stage and commit in semantic, reviewable groups. | [skills/commit/SKILL.md](skills/commit/SKILL.md) |
 | `context7-research` | Library/API documentation research via Context7 MCP (version-specific, migrations, primary sources). | [skills/context7-research/SKILL.md](skills/context7-research/SKILL.md) |
 | `convex-audit` | Audit Convex backends: schema, security, runtime edges, migrations, function-surface risk. | [skills/convex-audit/SKILL.md](skills/convex-audit/SKILL.md) |
 | `convex-best-practices` | Production Convex: organization, queries, validation, TypeScript, errors, design philosophy. | [skills/convex-best-practices/SKILL.md](skills/convex-best-practices/SKILL.md) |
 | `convex-component-adoption-planner` | Research Convex components vs a live graph; scored Q&A; adoption or rejection packs (`PLAN.md`, prompts). | [skills/convex-component-adoption-planner/SKILL.md](skills/convex-component-adoption-planner/SKILL.md) |
 | `convex-feature-spec` | Convex-first feature specs: model, API, rollout, verification (not implementation audits). | [skills/convex-feature-spec/SKILL.md](skills/convex-feature-spec/SKILL.md) |
+| `customer-research` | Run or synthesize customer research: interviews, surveys, review and Reddit mining, personas, and jobs-to-be-done. | [skills/customer-research/SKILL.md](skills/customer-research/SKILL.md) |
 | `dash-audit` | Audit Dash apps: callbacks, state, layout, accessibility, Dash-specific UX. | [skills/dash-audit/SKILL.md](skills/dash-audit/SKILL.md) |
 | `deep-researcher` | Deep cited research across Codex web, Context7 API, GitHub, source, rendered pages, Firecrawl, and evidence ledgers. | [skills/deep-researcher/SKILL.md](skills/deep-researcher/SKILL.md) |
 | `design-motion-audit` | Audit a repo, route, screen, or 3D scene for motion quality — token consistency, R3F/Reanimated polish, performance, reduced-motion, and accessibility — returning a prioritized punch list. | [skills/design-motion-audit/SKILL.md](skills/design-motion-audit/SKILL.md) |
@@ -336,13 +340,17 @@ for local development and validation commands.
 | `grill-me` | Stress-test a plan or design with exhaustive Q&A until the decision tree is clear. | [skills/grill-me/SKILL.md](skills/grill-me/SKILL.md) |
 | `gsap` | Master GSAP skill for React/Next.js and vanilla JS: tweens, timelines, ScrollTrigger, the `useGSAP` hook, every free plugin (SplitText, MorphSVG, DrawSVG, Flip, Draggable), `gsap.utils`, performance, and reduced-motion — with a Next.js recipe cookbook and the `gsap-audit` CLI. | [skills/gsap/SKILL.md](skills/gsap/SKILL.md) |
 | `improve-codebase-architecture-brm` | Read-only scan for deepening opportunities that turn shallow modules into deep ones, reported as ranked candidates in chat. | [skills/improve-codebase-architecture-brm/SKILL.md](skills/improve-codebase-architecture-brm/SKILL.md) |
+| `improve-retention` | Diagnose churn, activation, and onboarding drop-off with the B=MAP behavior model: motivation, ability, and prompt. | [skills/improve-retention/SKILL.md](skills/improve-retention/SKILL.md) |
 | `improve-ui` | Read-only design-system drift audit: prove each deviation from a documented design contract, then plan verified refinements. System consistency only — not a general UI review. | [skills/improve-ui/SKILL.md](skills/improve-ui/SKILL.md) |
 | `kimi-ui-agent` | Explicit-only Kimi-powered UI agent for repo profiling, adapter setup, and plan-first frontend worktree orchestration. | [skills/kimi-ui-agent/SKILL.md](skills/kimi-ui-agent/SKILL.md) |
 | `langgraph-multiagent` | LangGraph/LangChain multi-agent: supervisors, handoffs, RAG, memory, guardrails, migrations. | [skills/langgraph-multiagent/SKILL.md](skills/langgraph-multiagent/SKILL.md) |
+| `mom-test` | Customer interview questions and validation: real demand versus politeness, who to ask, and why people buy or leave. | [skills/mom-test/SKILL.md](skills/mom-test/SKILL.md) |
+| `monetizing-innovation` | Pricing and packaging from willingness to pay: segments, tiers, freemium versus trial, and price increases. | [skills/monetizing-innovation/SKILL.md](skills/monetizing-innovation/SKILL.md) |
 | `motion` | Motion/CSS animation via the Motion AI Kit: best practices, API and example search, CSS spring generation, transition visualisation, and MotionScore performance audits. | [skills/motion/SKILL.md](skills/motion/SKILL.md) |
 | `multi-model-review` | Pre-PR multi-model review: parallel Opus Agent lane plus direct pinned `codex exec` adversarial lane, then adversarial verification of merged findings. | [skills/multi-model-review/SKILL.md](skills/multi-model-review/SKILL.md) |
 | `new-branch` | Create a conventional, semver-friendly branch first, then plan work and the PR. | [skills/new-branch/SKILL.md](skills/new-branch/SKILL.md) |
 | `notebook-ml-architect` | ML notebooks: leakage, reproducibility, refactor, modular pipelines, notebook→script. | [skills/notebook-ml-architect/SKILL.md](skills/notebook-ml-architect/SKILL.md) |
+| `obviously-awesome` | Product positioning: competitive alternatives, unique attributes, best-fit customers, and market category. | [skills/obviously-awesome/SKILL.md](skills/obviously-awesome/SKILL.md) |
 | `opensrc` | Canonical source-level dependency inspection with the `opensrc` CLI for package internals, version diffs, and upgrade audits. | [skills/opensrc/SKILL.md](skills/opensrc/SKILL.md) |
 | `parallel-cli` | Parallel web data via CLI: URL extraction, deep research, enrichment, entity discovery, memory recall, and web monitoring. Routes general web search to the parallel-search MCP server and escalates to `parallel-cli search` only when MCP is insufficient. | [skills/parallel-cli/SKILL.md](skills/parallel-cli/SKILL.md) |
 | `platform-architect` | Full-stack/native across Next.js, Expo, Convex, monorepos: detection, planning, repo verification. | [skills/platform-architect/SKILL.md](skills/platform-architect/SKILL.md) |
@@ -373,6 +381,7 @@ for local development and validation commands.
 | `tanstack-router` | TanStack Router: file routes, typed context, search params, loaders, navigation, code splitting, errors. | [skills/tanstack-router/SKILL.md](skills/tanstack-router/SKILL.md) |
 | `tanstack-start` | TanStack Start: server functions, middleware, server routes, auth boundaries, SSR, deployment. | [skills/tanstack-start/SKILL.md](skills/tanstack-start/SKILL.md) |
 | `technical-writing` | Internal engineering docs: PRDs, specs, architecture, runbooks, migrations, and maintainer guides. | [skills/technical-writing/SKILL.md](skills/technical-writing/SKILL.md) |
+| `top-design` | Awwwards-level marketing sites: dramatic typography, art direction, cinematic scroll, and performant motion. | [skills/top-design/SKILL.md](skills/top-design/SKILL.md) |
 | `upgrade-pack-generator` | Repo-local upgrade packs under `.agents/plans/upgrade/` (playbook, prompts, manifest). | [skills/upgrade-pack-generator/SKILL.md](skills/upgrade-pack-generator/SKILL.md) |
 | `vitest-dev` | Vitest for TypeScript + Next.js: stable suites, fast local + CI, sharding. | [skills/vitest-dev/SKILL.md](skills/vitest-dev/SKILL.md) |
 | `wcag-audit-patterns` | WCAG 2.2 conformance audit: SC-numbered checklist, axe-core and Playwright harness, pa11y and Lighthouse CLI, and remediation guidance. | [skills/wcag-audit-patterns/SKILL.md](skills/wcag-audit-patterns/SKILL.md) |

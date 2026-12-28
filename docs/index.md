@@ -3,6 +3,10 @@
 This directory documents the research, subagent, operating-layer, and
 skill-authoring systems added to this repository:
 
+- [Ads](../skills/ads/SKILL.md): paid ads planning, execution, and audit with
+  channel, budget, CPA, and kill-or-keep decisions.
+- [AI SEO](../skills/ai-seo/SKILL.md): get cited in AI answers through AEO,
+  GEO, llms.txt, and agent-readable pages.
 - [Code Quality](../skills/code-quality/SKILL.md): scoped implementation and
   review with reuse, precise contracts, proportional verification, and simplification.
 - [Code Review (BRM)](../skills/code-review-brm/SKILL.md): read-only review of
@@ -11,10 +15,24 @@ skill-authoring systems added to this repository:
   design vocabulary for interfaces, seams, adapters, and testability.
 - [Codex Utils](../skills/codex-utils/SKILL.md): session-aware tool discovery,
   safe parallel reads, clarification, and source verification.
+- [Cold Email](../skills/cold-email/SKILL.md): B2B cold outbound, follow-ups,
+  replies, sending domains, and deliverability.
+- [Customer Research](../skills/customer-research/SKILL.md): interviews, surveys,
+  review mining, personas, and jobs-to-be-done.
 - [Docs Cleaner](../skills/docs-cleaner/SKILL.md): post-change documentation
   governance and evidence-preserving consolidation.
 - [Improve Codebase Architecture (BRM)](../skills/improve-codebase-architecture-brm/SKILL.md):
   read-only scan for ranked deepening opportunities.
+- [Improve Retention](../skills/improve-retention/SKILL.md): diagnose churn and
+  onboarding drop-off with the B=MAP behavior model.
+- [Mom Test](../skills/mom-test/SKILL.md): customer interview questions that
+  separate real demand from politeness.
+- [Monetizing Innovation](../skills/monetizing-innovation/SKILL.md): pricing and
+  packaging from willingness to pay.
+- [Obviously Awesome](../skills/obviously-awesome/SKILL.md): product positioning
+  from competitive alternatives and best-fit customers.
+- [Top Design](../skills/top-design/SKILL.md): Awwwards-level marketing sites with
+  art direction and performant motion.
 - `codex-research`: Rust CLI for evidence-first research helpers.
 - `codex-dev`: current CLI for local task capsule lifecycle, structured
   evidence, subspawn plan/outcome/synthesis capture, repo-native policy gates,
