@@ -1,0 +1,4 @@
+interface:
+  display_name: "Founder Engineering"
+  short_description: "Architecture, product craft, and maintenance tradeoffs"
+  default_prompt: "Use $founder-engineering to find and verify the smallest complete change for this task."
