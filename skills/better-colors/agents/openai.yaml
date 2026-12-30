@@ -1,3 +1,4 @@
 interface:
   display_name: "Better Colors"
   short_description: "Building, naming and applying color systems"
+  default_prompt: "Use $better-colors to review this interface's color tokens, palette, and rendered contrast."

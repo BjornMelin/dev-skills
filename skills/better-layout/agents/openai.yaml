@@ -1,3 +1,4 @@
 interface:
   display_name: "Better Layout"
   short_description: "Structure, grouping, alignment and adaptive layout"
+  default_prompt: "Use $better-layout to review this interface's grouping, alignment, and responsive layout."

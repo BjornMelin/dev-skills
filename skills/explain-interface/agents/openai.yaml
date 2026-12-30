@@ -1,5 +1,6 @@
 interface:
   display_name: "Explain Interface"
   short_description: "How was this built? From a URL or a screenshot"
+  default_prompt: "Use $explain-interface to explain how this interface or effect was built using the supplied URL or screenshot."
 policy:
   allow_implicit_invocation: false

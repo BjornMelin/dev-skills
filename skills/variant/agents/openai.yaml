@@ -1,5 +1,6 @@
 interface:
   display_name: "Variant"
   short_description: "Several versions of one UI piece behind a picker"
+  default_prompt: "Use $variant to build distinct versions of this component behind a temporary picker."
 policy:
   allow_implicit_invocation: false

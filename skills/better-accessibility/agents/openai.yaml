@@ -1,3 +1,4 @@
 interface:
   display_name: "Better Accessibility"
   short_description: "Focus, keyboard, ARIA, forms and screen readers"
+  default_prompt: "Use $better-accessibility to review this interface for WCAG 2.2 accessibility, including semantics, keyboard access, forms, and zoom."

@@ -1,3 +1,4 @@
 interface:
   display_name: "Better UI"
   short_description: "Design engineering details for polished interfaces"
+  default_prompt: "Use $better-ui to review this interface's surfaces, icons, borders, and optical alignment."

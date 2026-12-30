@@ -1,5 +1,6 @@
 interface:
   display_name: "State Machine"
   short_description: "Every state of one component on a throwaway page, behind a switcher"
+  default_prompt: "Use $state-machine to render this component's states on a temporary page with a state switcher."
 policy:
   allow_implicit_invocation: false

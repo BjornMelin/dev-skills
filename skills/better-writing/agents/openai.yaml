@@ -1,3 +1,4 @@
 interface:
   display_name: "Better Writing"
   short_description: "UX writing, interface copy and microcopy"
+  default_prompt: "Use $better-writing to review this interface's labels, messages, empty states, and other microcopy."

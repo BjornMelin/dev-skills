@@ -1,5 +1,6 @@
 interface:
   display_name: "Build Design"
   short_description: "Build UI from a design file so it matches"
+  default_prompt: "Use $build-design to build the supplied design using this project's existing components and tokens."
 policy:
   allow_implicit_invocation: false
