@@ -38,15 +38,14 @@ lane unable to obtain the rubric it exists to apply.
 
 ## Why these are roles, not one agent per domain
 
-`better-interface` covers six domains. Defining one agent per domain would mean six
-definitions to keep in step with six skills, and six more entries in the always-on agent
-listing. These three are defined per **role** instead — the domain skill is named in the
-prompt, so three definitions cover all six domains, and the skills stay the unit of knowledge
-while the agents stay the unit of execution.
+`better-interface` routes seven domains through these three roles, including motion via
+`better-motion`. Each lane receives the domain skill in its dispatch prompt and loads its
+rubric at runtime. For branch, PR, or worktree diffs, the router delegates scope and
+removed-line inspection to `interface-review`.
 
-The frontmatter `skills:` field can preload a skill's full content into an agent. It is
-deliberately unused here for the same reason: baking a domain skill into an agent would force
-the six-file split back on us.
+The [suite's explicitly invoked workflows](../../docs/index.md#skill-references)
+also cover viewport audits, component states, stress tests, variants, interface
+explanations, and skill authoring.
 
 ## Why pinned model and effort
 

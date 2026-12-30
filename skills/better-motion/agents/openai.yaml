@@ -1,0 +1,4 @@
+interface:
+  display_name: "Better Motion"
+  short_description: "When to animate, exact values and recipes for transitions, layout animation and drag"
+  default_prompt: "Use $better-motion to review this interface's transitions, animation timing, and reduced-motion behavior."

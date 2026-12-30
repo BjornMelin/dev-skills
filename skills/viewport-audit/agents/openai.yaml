@@ -1,0 +1,6 @@
+interface:
+  display_name: "Viewport Audit"
+  short_description: "Audit an app at every width, fix what breaks and save before and after screenshots"
+  default_prompt: "Use $viewport-audit to audit these routes across viewport widths and capture before-and-after screenshots of fixes."
+policy:
+  allow_implicit_invocation: false

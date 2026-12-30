@@ -1,0 +1,6 @@
+interface:
+  display_name: "Interface Review"
+  short_description: "Branch, PR and working-tree interface review"
+  default_prompt: "Use $interface-review to review this diff for introduced or regressed interface issues."
+policy:
+  allow_implicit_invocation: false

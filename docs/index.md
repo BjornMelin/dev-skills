@@ -151,11 +151,20 @@ out of version control.
 - [Expo Motion Audit Reference](reference/expo-motion-audit.md)
 - [Interface Skill Suite](../skills/better-interface/SKILL.md): cross-discipline
   interface review and build across accessibility, layout, writing, typography,
-  color, and UI polish. Four modes (`quick`, `core`, `full`, `build`), a
+  color, UI polish, and [motion](../skills/better-motion/SKILL.md). Four modes
+  (`quick`, `core`, `full`, `build`), a
   detect/judge/consolidate lane pipeline with JSON hand-back schemas in
   `skills/better-interface/references/`, and the lane roles in
   [`subagents/claude`](../subagents/claude/ROLE_CATALOG.md) — taste and consolidator are
   read-only by tool scope; the evidence lane holds `Bash` and is non-mutating by instruction.
+  The suite includes seven explicitly invoked workflows:
+  [interface-review](../skills/interface-review/SKILL.md),
+  [viewport-audit](../skills/viewport-audit/SKILL.md),
+  [state-machine](../skills/state-machine/SKILL.md),
+  [break](../skills/break/SKILL.md),
+  [variant](../skills/variant/SKILL.md),
+  [explain-interface](../skills/explain-interface/SKILL.md), and
+  [upskill](../skills/upskill/SKILL.md).
 - [`kimi-ui-agent`](reference/kimi-ui-agent.md)
 - [Rust Skill Suite](reference/rust-skill-suite.md)
 - [Subagent Creator Skill](reference/subagent-creator.md)

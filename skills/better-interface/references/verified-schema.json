@@ -59,9 +59,10 @@
         "better-writing",
         "better-typography",
         "better-colors",
-        "better-ui"
+        "better-ui",
+        "better-motion"
       ],
-      "description": "Every domain, keyed by name. All six keys are required, so a domain cannot be silently omitted and cannot appear twice.",
+      "description": "Every domain, keyed by name. All seven keys are required, so a domain cannot be silently omitted and cannot appear twice.",
       "properties": {
         "better-accessibility": {
           "type": "object",
@@ -248,6 +249,37 @@
               "description": "Findings count, or the reason for the state. Required non-empty for not-in-scope and not-reviewed."
             }
           }
+        },
+        "better-motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "evidence",
+            "result"
+          ],
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "judged",
+                "clear",
+                "detected-only",
+                "not-reviewed",
+                "not-in-scope",
+                "degraded"
+              ],
+              "description": "judged/clear permit Approve. detected-only, not-reviewed and degraded force Inconclusive. not-in-scope is valid only in build mode and permits Approve, but requires a reason in `result`."
+            },
+            "evidence": {
+              "type": "string",
+              "description": "What was actually inspected, or why nothing was."
+            },
+            "result": {
+              "type": "string",
+              "description": "Findings count, or the reason for the state. Required non-empty for not-in-scope and not-reviewed."
+            }
+          }
         }
       }
     },
@@ -282,9 +314,10 @@
               "better-writing",
               "better-typography",
               "better-colors",
-              "better-ui"
+              "better-ui",
+              "better-motion"
             ],
-            "description": "Must match a key in `coverage`; the same six-domain vocabulary as the lane schemas."
+            "description": "Must match a key in `coverage`; the same seven-domain vocabulary as the lane schemas."
           },
           "locations": {
             "type": "array",

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Break"
+  short_description: "Render one component under hostile inputs and report what breaks"
+  default_prompt: "Use $break to stress-test this component on a temporary page and report which inputs or viewports break it."
+policy:
+  allow_implicit_invocation: false

@@ -7,7 +7,6 @@ metadata:
   companion-skills:
     - better-interface
     - design-motion-audit
-    - improve-ui
     - wcag-audit-patterns
 ---
 
@@ -289,11 +288,10 @@ Load only companions present in this repository and relevant to the lane:
 - `motion`, `gsap`, or `expo-motion` for implementation-specific motion.
 - `design-motion-audit` for a read-only cross-stack motion punch list.
 - `r3f-scene-polish` for existing Three.js/R3F cinematic look development.
-- `improve-ui` for documented design-system drift and Contract/Runtime/
-  Correction evidence.
-- `wcag-audit-patterns` and `web-interface-guidelines` for web conformance.
+- `wcag-audit-patterns` for WCAG 2.2 A/AA conformance.
+- Prefer `interface-review` if available for introduced or regressed issues in a UI diff.
 - `better-ui`, `better-colors`, `better-typography`, `better-layout`,
-  `better-accessibility`, and `better-writing` for focused craft ownership.
+  `better-accessibility`, `better-writing`, and `better-motion` for focused craft review.
 - `better-interface` for a cross-discipline interface review/build workflow.
 - `autoreview` or `multi-model-review` for independent code-review support.
 

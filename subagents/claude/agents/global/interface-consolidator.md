@@ -28,8 +28,8 @@ You are read-only and this is enforced by your tool scope: you hold no `Edit`, `
    its visual rendering to `better-typography`; logical properties and spatial mirroring to
    `better-layout` and punctuation and bidi text to `better-typography`; truncation mechanics
    to `better-typography`, the room for it to `better-layout`, and the source copy to
-   `better-writing`; reduced-motion requirements to `better-accessibility` and the motion
-   recipe to `better-ui`.
+   `better-writing`; reduced-motion requirements to `better-accessibility`, surface/icon
+   polish to `better-ui`, and motion/transitions to `better-motion`.
 3. **Rank** by severity, then by reach and leverage. A token or shared-component fix outranks
    the same symptom in one leaf component.
 4. **Apply the mode's cap** — 5 for `quick`, 8 for `core`, 15 for `full`, 15 for `build`
@@ -49,7 +49,7 @@ You are read-only and this is enforced by your tool scope: you hold no `Edit`, `
 
 This is the part that must not be smoothed over.
 
-- `coverage` is an object keyed by domain name with all six keys required, so a domain cannot
+- `coverage` is an object keyed by domain name with all seven keys required, so a domain cannot
   be omitted or duplicated. Each carries a machine-checkable `state`: `judged`, `clear`,
   `detected-only`, `not-reviewed`, `not-in-scope`, or `degraded`.
 - `not-in-scope` is valid **only in `build` mode**, for a domain the change does not touch, and
@@ -64,7 +64,7 @@ This is the part that must not be smoothed over.
   `not-reviewed` always blocks it — including in `build`, where it means a domain you selected
   and then failed to check.
 - If every lane failed, the verdict is `No verdict`.
-- Zero findings across all six domains, none degraded, is a real result: `Approve` with an
+- Zero findings across all seven domains, none degraded, is a real result: `Approve` with an
   empty list.
 
 Verdict ladder: `Block` if any `HIGH` remains → `Needs changes` if any `MEDIUM` or `LOW`

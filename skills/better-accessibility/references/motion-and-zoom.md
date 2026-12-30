@@ -1,79 +1,32 @@
-# Motion and Zoom
+# Motion and zoom
 
-`prefers-reduced-motion`, zoom and reflow, and unit choices that respect user settings.
+`prefers-reduced-motion`, timed UI, zoom and reflow.
 
 ## prefers-reduced-motion
 
-Make motion opt-in: wrap animations in `@media (prefers-reduced-motion: no-preference)` so users who asked for reduced motion get the static version by default, instead of you chasing every animation with an override.
+Wrap animations in `@media (prefers-reduced-motion: no-preference)`, so users who asked for reduced motion get the static version without an override per animation. The fallback recipe is `better-motion`'s.
 
-```css
-/* Good: motion is opt-in */
-.card {
-  /* static styles */
-}
-@media (prefers-reduced-motion: no-preference) {
-  .card {
-    transition: transform 200ms ease-out;
-  }
-}
-```
+### What to gate vs keep
 
-```tsx
-// Tailwind: motion-safe / motion-reduce variants
-<div className="motion-safe:transition-transform motion-safe:hover:-translate-y-1" />
-```
+Reduced motion targets vestibular triggers, not feedback.
 
-For an existing codebase where opt-in isn't feasible, the global kill switch is the fallback:
+| Disable entirely | Keep |
+| --- | --- |
+| Parallax scrolling | Loading spinners and progress |
+| Autoplaying video, GIFs, looping decoration | Instant state changes (hover color, focus ring) |
+| Spinning, large-scale movement across the screen | Brief functional feedback (button press) |
 
-```css
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-```
-
-`0.01ms` rather than `none` so `animationend`/`transitionend` events still fire and JS that waits on them doesn't hang.
-
-### What to disable vs reduce
-
-Reduced motion means reduced, not eliminated: it targets vestibular triggers, not feedback.
-
-| Disable entirely | Replace | Keep |
-| --- | --- | --- |
-| Parallax scrolling | Slide/scale/zoom transitions → opacity crossfade | Loading spinners and progress |
-| Autoplaying video, GIFs, looping decoration | Smooth scrolling → instant jump | Instant state changes (hover color, focus ring) |
-| Spinning, large-scale movement across the screen | Auto-rotating carousels → start paused | Brief functional feedback (button press) |
-
-Nonessential animations must be interruptible and driven by user input; nothing should autoplay or refuse to stop. Essential motion — loading spinners, progress indicators, feedback for a user's own action — is exempt from the no-autoplay rule. Under reduced motion, carousels start paused.
+Slide, scale and zoom transitions and smooth scrolling run only without the preference. Auto-rotating carousels start paused under it.
 
 ## Autoplay and timed UI
 
-Motion the user didn't ask for, and UI that acts on its own schedule:
-
-- **No autoplaying media without visible controls** (WCAG 2.2.2): moving, blinking, or scrolling content needs a visible pause, stop, or hide control when all three hold — it starts automatically, it lasts more than 5 seconds, and it is presented alongside other content. Auto-updating information has the same requirement. Muted looping hero videos are covered; a full-screen loader with nothing beside it is not, and motion that is essential to the activity is exempt. Treat the three conditions as the test, not the 5 seconds alone.
-- **Prefer explicit dismissal over timers.** Auto-dismissing toasts are acceptable only for low-stakes confirmations; anything containing an action, an error, or information the user may need to act on stays until dismissed. If a toast must time out, 5 seconds is the floor, and hovering or focusing it pauses the timer.
+- **Looping media counts** (2.2.2). A muted looping hero video needs the pause, stop or hide control too.
+- **Explicit dismissal over timers.** Auto-dismissal suits low-stakes confirmations and nothing else.
+- **Pause on attention.** Where a toast must time out, give it at least 5 seconds, and pause the timer while it is hovered or focused.
 - **Never put critical information only in a timed element.** A vanished toast with the only link to an undo action is data loss on a schedule.
 
 ## Zoom and reflow
 
-- **200% zoom** (WCAG 1.4.4): all content and functionality must survive text scaled to 200%. Never block zoom: no `user-scalable=no`, no `maximum-scale=1`. Browser handling of those viewport values varies and has changed over time — several now ignore them precisely because blocking zoom is a failure — so treat the attribute as a defect regardless of whether the current browser happens to honour it.
-- **Reflow at 320px** (WCAG 1.4.10): at 400% zoom on a 1280px viewport (equivalent to a 320px viewport) the page must work with vertical scrolling only: no two-dimensional scrolling except for genuinely 2D content (tables, maps, code blocks), which scroll inside their own container.
+The 320px of 1.4.10 is a 1280px viewport at 400% zoom. Genuinely 2D content is the exception: tables, maps and code blocks scroll inside their own container.
 
-Fixed heights are what break under zoom: use `min-height` on anything containing text and let containers grow.
-
-### rem vs px
-
-Respect how the codebase is set up: if the project sizes in `px` (or an established Tailwind scale), stay consistent with it; don't introduce mixed units into someone else's system. Where you do have the choice (new code, or a codebase already on `rem`), `rem` respects the user's base font size and `px` ignores it:
-
-| Use `rem` | Use `px` |
-| --- | --- |
-| `font-size` | Borders and hairlines |
-| `max-width` of text containers | Focus outline width and offset |
-| Media-query breakpoints (`@media (min-width: 48rem)`) | `box-shadow` details |
-| Spacing that should scale with text | Fixed-size decorations |
-
-Breakpoints are where the choice matters most: at a larger base font size, an `em`/`rem` query switches to the mobile layout when the text needs it; a `px` query doesn't.
+Write media queries in `rem` or `em` where the codebase allows. At a larger browser font size such a query switches to the narrow layout when the text needs it, and a `px` query does not. Breakpoint placement belongs to `better-layout`.
