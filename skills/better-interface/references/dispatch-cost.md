@@ -6,10 +6,10 @@ in kind — not as a ratio to plan capacity against. Re-measure on your own surf
 
 **Dispatching a lane is not cheap. Measure before you assume.** A single detect lane over one
 484-line component — reading the component, its four UI primitives, and the installed Radix
-source — cost roughly **150k tokens and 14 minutes** at maximum reasoning effort. Six of those
-is most of a million tokens. What a lane buys is *depth and a clean context*, not savings:
+source — cost roughly **150k tokens and 14 minutes** at maximum reasoning effort. Seven of those
+can exceed a million tokens. What a lane buys is *depth and a clean context*, not savings:
 that run traced into `node_modules` to check what the dialog primitive actually renders, which
-an inline pass sharing context with five other rule sets will not do.
+an inline pass sharing context with six other rule sets will not do.
 
 So dispatch is a deliberate spend, and the mode ladder is a cost ladder:
 
@@ -53,4 +53,4 @@ shallower sweep and report it as full coverage.
 
 Never send interface copy, visual design, motion, or naming decisions to a non-Claude model for judgment: those are taste calls. Detection of mechanical copy defects — terminology drift, inconsistent capitalization, non-verb-first labels, a placeholder restating its label — is a lint and may run anywhere.
 
-If the host cannot run lanes, do the same passes inline in the review order above and say so in **Scope and Coverage**. All six rule sets stay resident on that path, so prefer `quick` or a narrowed scope there.
+If the host cannot run lanes, do the same passes inline in the review order above and say so in **Scope and Coverage**. All seven rule sets stay resident on that path, so prefer `quick` or a narrowed scope there.

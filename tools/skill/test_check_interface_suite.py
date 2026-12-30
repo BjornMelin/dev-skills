@@ -46,6 +46,7 @@ DOMAINS = [
     "better-typography",
     "better-colors",
     "better-ui",
+    "better-motion",
 ]
 
 TRACKED = [
@@ -270,13 +271,13 @@ def main() -> int:
         failures,
     )
 
-    # Coverage honesty: all six domains must be enumerated in the schema.
+    # Coverage honesty: all seven domains must be enumerated in the schema.
     case(
         "domain dropped from verified-schema coverage",
         VERIFIED_SCHEMA,
         '"better-ui"',
         '"better-ui-typo"',
-        "coverage must require all six domain keys",
+        "coverage must require all seven domain keys",
         failures,
     )
     case(

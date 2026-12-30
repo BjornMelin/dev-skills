@@ -300,13 +300,16 @@ for local development and validation commands.
 | `autoreview` | Codex-only structured closeout review helper for local, branch, or commit diffs. | [skills/autoreview/SKILL.md](skills/autoreview/SKILL.md) |
 | `aws-architecture` | AWS architecture: service selection, boundaries, rollout, and verification. | [skills/aws-architecture/SKILL.md](skills/aws-architecture/SKILL.md) |
 | `batch-grill-with-docs` | Batch-grill a plan or design round by round with recommended answers and close-call scoring, capturing ADRs and a glossary via domain-modeling. | [skills/batch-grill-with-docs/SKILL.md](skills/batch-grill-with-docs/SKILL.md) |
-| `better-accessibility` | Accessibility engineering for product interfaces: focus and keyboard support, ARIA, semantic HTML, forms, hit areas, and screen readers. | [skills/better-accessibility/SKILL.md](skills/better-accessibility/SKILL.md) |
-| `better-colors` | OKLCH color for the web: conversion, palette generation, APCA and WCAG contrast, gamut and display-p3 fallbacks, Tailwind v4 theming, and semantic tokens. | [skills/better-colors/SKILL.md](skills/better-colors/SKILL.md) |
-| `better-interface` | Cross-discipline interface review and build that coordinates the six `better-*` domain skills across quick, core, full, and build modes. | [skills/better-interface/SKILL.md](skills/better-interface/SKILL.md) |
-| `better-layout` | Layout structure: grouping, alignment, spacing, reading order, progressive disclosure, responsive breakpoints, and RTL mirroring with logical properties. | [skills/better-layout/SKILL.md](skills/better-layout/SKILL.md) |
-| `better-typography` | Web typography: typeface pairing, variable fonts and OpenType, type scales, line-height and measure, wrapping, truncation, and iOS input zoom. | [skills/better-typography/SKILL.md](skills/better-typography/SKILL.md) |
-| `better-ui` | Visual polish for surfaces and icons: concentric border radius, shadows versus borders, image outlines, optical alignment, and icon stroke weight. | [skills/better-ui/SKILL.md](skills/better-ui/SKILL.md) |
-| `better-writing` | Interface copy and UX microcopy: button and link labels, form errors, placeholders, settings labels, empty states, and notifications. | [skills/better-writing/SKILL.md](skills/better-writing/SKILL.md) |
+| `better-accessibility` | Web accessibility against WCAG 2.2: native semantics, keyboard/focus, ARIA, forms, screen readers, hit areas, and zoom. | [skills/better-accessibility/SKILL.md](skills/better-accessibility/SKILL.md) |
+| `better-colors` | Color systems and contrast verification: semantic tokens, OKLCH ramps, format conversion, interpolation, and rendered-pair contrast. | [skills/better-colors/SKILL.md](skills/better-colors/SKILL.md) |
+| `better-interface` | Coordinate seven interface domains across quick, core, full, and build modes, with a change-scoped handoff to `interface-review`. | [skills/better-interface/SKILL.md](skills/better-interface/SKILL.md) |
+| `better-layout` | Web layout structure: grouping, alignment, logical properties, flex/grid shrinking, responsive breakpoints, safe areas, and i18n growth. | [skills/better-layout/SKILL.md](skills/better-layout/SKILL.md) |
+| `better-motion` | Web motion engineering: when to animate, duration/easing/spring values, enter/exit, icon swaps, layoutId, drag, and reduced motion. | [skills/better-motion/SKILL.md](skills/better-motion/SKILL.md) |
+| `better-typography` | Web typography: type scale, line-height, tracking, measure, tabular numerals, wrapping, truncation, punctuation, and OpenType features. | [skills/better-typography/SKILL.md](skills/better-typography/SKILL.md) |
+| `better-ui` | Web UI surface and icon polish: concentric radii, optical alignment, layered shadows vs. borders, image outlines, and icon states. | [skills/better-ui/SKILL.md](skills/better-ui/SKILL.md) |
+| `better-writing` | Interface copy and UX writing: labels, errors, empty states, confirmations, voice consistency, and actionable microcopy. | [skills/better-writing/SKILL.md](skills/better-writing/SKILL.md) |
+| `break` | Stress-test one component on a temporary harness under hostile inputs, edge data, and extreme viewports; report what breaks. | [skills/break/SKILL.md](skills/break/SKILL.md) |
+| `build-design` | Build UI from a Figma file or design screenshot to match the design using the project's existing tokens and components. | [skills/build-design/SKILL.md](skills/build-design/SKILL.md) |
 | `bun-dev` | The Bun skill: development, build, and runtime knowledge (PM, lockfiles, monorepos, tests/build, TypeScript, Bun-native APIs, Vercel Bun runtime) plus an optional native audit/fix/validate engine (`codex-dev bun`). | [skills/bun-dev/SKILL.md](skills/bun-dev/SKILL.md) |
 | `caveman-compress` | Compress docs and prose for fewer tokens while keeping substance, code, URLs, and structure. | [skills/caveman-compress/SKILL.md](skills/caveman-compress/SKILL.md) |
 | `code-quality` | Scoped implementation and review: reuse, ownership, precise types, meaningful tests, and removal of accidental complexity. | [skills/code-quality/SKILL.md](skills/code-quality/SKILL.md) |
@@ -333,6 +336,7 @@ for local development and validation commands.
 | `docker-architect` | Docker/Compose: Dockerfiles, Compose, CI, security hardening, audits. | [skills/docker-architect/SKILL.md](skills/docker-architect/SKILL.md) |
 | `docs-align` | Post-implement docs alignment: drift detection, ADRs, specs, README, `AGENTS.md`. | [skills/docs-align/SKILL.md](skills/docs-align/SKILL.md) |
 | `docs-cleaner` | Keep docs truthful after changes and consolidate redundant documentation with preservation evidence. | [skills/docs-cleaner/SKILL.md](skills/docs-cleaner/SKILL.md) |
+| `explain-interface` | Explain how a website, visual effect, or animation was built from a live URL or screenshot using agent-browser, DevTools, or source. | [skills/explain-interface/SKILL.md](skills/explain-interface/SKILL.md) |
 | `expo-motion` | Master Expo/React Native motion skill for iOS, Android, and web: Reanimated 4, worklets, gestures, layout animations, scroll, Expo Router/native-stack transitions, NativeWind boundaries, accessibility/performance, React Native Skia, and manifest-driven validation — with an Expo/RN recipe cookbook and the `expo-motion-audit` CLI. | [skills/expo-motion/SKILL.md](skills/expo-motion/SKILL.md) |
 | `finalize-branch` | Pre-merge branch and PR closeout for hard cuts, product completeness, dependency-native simplification, validation, docs, and merge readiness. | [skills/finalize-branch/SKILL.md](skills/finalize-branch/SKILL.md) |
 | `firecrawl` | Firecrawl CLI for cache-aware search, scrape, map, crawl, interact, monitor, research, download, diagnostics, feedback, and document parse tasks. | [skills/firecrawl/SKILL.md](skills/firecrawl/SKILL.md) |
@@ -341,7 +345,7 @@ for local development and validation commands.
 | `gsap` | Master GSAP skill for React/Next.js and vanilla JS: tweens, timelines, ScrollTrigger, the `useGSAP` hook, every free plugin (SplitText, MorphSVG, DrawSVG, Flip, Draggable), `gsap.utils`, performance, and reduced-motion — with a Next.js recipe cookbook and the `gsap-audit` CLI. | [skills/gsap/SKILL.md](skills/gsap/SKILL.md) |
 | `improve-codebase-architecture-brm` | Read-only scan for deepening opportunities that turn shallow modules into deep ones, reported as ranked candidates in chat. | [skills/improve-codebase-architecture-brm/SKILL.md](skills/improve-codebase-architecture-brm/SKILL.md) |
 | `improve-retention` | Diagnose churn, activation, and onboarding drop-off with the B=MAP behavior model: motivation, ability, and prompt. | [skills/improve-retention/SKILL.md](skills/improve-retention/SKILL.md) |
-| `improve-ui` | Read-only design-system drift audit: prove each deviation from a documented design contract, then plan verified refinements. System consistency only — not a general UI review. | [skills/improve-ui/SKILL.md](skills/improve-ui/SKILL.md) |
+| `interface-review` | Review a branch, PR, or uncommitted diff for introduced/regressed UI issues across all 7 domains without mutating code. | [skills/interface-review/SKILL.md](skills/interface-review/SKILL.md) |
 | `kimi-ui-agent` | Explicit-only Kimi-powered UI agent for repo profiling, adapter setup, and plan-first frontend worktree orchestration. | [skills/kimi-ui-agent/SKILL.md](skills/kimi-ui-agent/SKILL.md) |
 | `langgraph-multiagent` | LangGraph/LangChain multi-agent: supervisors, handoffs, RAG, memory, guardrails, migrations. | [skills/langgraph-multiagent/SKILL.md](skills/langgraph-multiagent/SKILL.md) |
 | `mom-test` | Customer interview questions and validation: real demand versus politeness, who to ask, and why people buy or leave. | [skills/mom-test/SKILL.md](skills/mom-test/SKILL.md) |
@@ -372,6 +376,7 @@ for local development and validation commands.
 | `sentry-cli-fix-issues` | Fix Sentry issues from CLI evidence: issues, events, traces, logs, replays, Seer, privacy, and verification. | [skills/sentry-cli-fix-issues/SKILL.md](skills/sentry-cli-fix-issues/SKILL.md) |
 | `shadcn` | Manage shadcn/ui components: add, search, fix, style, and compose, with registry and component docs. | [skills/shadcn/SKILL.md](skills/shadcn/SKILL.md) |
 | `ship-branch` | Semantic commits, push, and open a PR to `main` with conventional title and body. | [skills/ship-branch/SKILL.md](skills/ship-branch/SKILL.md) |
+| `state-machine` | Render every UI state of one component on a throwaway harness with mock data and a state switcher for rapid refinement. | [skills/state-machine/SKILL.md](skills/state-machine/SKILL.md) |
 | `streamdown` | Streamdown: streaming markdown for AI UIs, Shiki/KaTeX/Mermaid, remend, hardening. | [skills/streamdown/SKILL.md](skills/streamdown/SKILL.md) |
 | `streamlit-master-architect` | Streamlit: reruns/state, caching/fragments, AppTest, components v2, security, Playwright E2E. | [skills/streamlit-master-architect/SKILL.md](skills/streamlit-master-architect/SKILL.md) |
 | `subagent-creator` | Create, validate, install, diff, sync, and smoke-test Codex custom subagent TOML role packs. | [skills/subagent-creator/SKILL.md](skills/subagent-creator/SKILL.md) |
@@ -384,9 +389,11 @@ for local development and validation commands.
 | `technical-writing` | Internal engineering docs: PRDs, specs, architecture, runbooks, migrations, and maintainer guides. | [skills/technical-writing/SKILL.md](skills/technical-writing/SKILL.md) |
 | `top-design` | Awwwards-level marketing sites: dramatic typography, art direction, cinematic scroll, and performant motion. | [skills/top-design/SKILL.md](skills/top-design/SKILL.md) |
 | `upgrade-pack-generator` | Repo-local upgrade packs under `.agents/plans/upgrade/` (playbook, prompts, manifest). | [skills/upgrade-pack-generator/SKILL.md](skills/upgrade-pack-generator/SKILL.md) |
+| `upskill` | Audit a repo and past agent sessions to propose high-leverage skills, hooks, or lint rules, then build the ones you select. | [skills/upskill/SKILL.md](skills/upskill/SKILL.md) |
+| `variant` | Build structurally distinct variants of one UI component in-page behind a picker, then keep the chosen variant and remove the rest. | [skills/variant/SKILL.md](skills/variant/SKILL.md) |
+| `viewport-audit` | Sweep web routes across mobile-to-desktop viewports with agent-browser or Playwright, fix breaks, and save before/after screenshots. | [skills/viewport-audit/SKILL.md](skills/viewport-audit/SKILL.md) |
 | `vitest-dev` | Vitest for TypeScript + Next.js: stable suites, fast local + CI, sharding. | [skills/vitest-dev/SKILL.md](skills/vitest-dev/SKILL.md) |
 | `wcag-audit-patterns` | WCAG 2.2 conformance audit: SC-numbered checklist, axe-core and Playwright harness, pa11y and Lighthouse CLI, and remediation guidance. | [skills/wcag-audit-patterns/SKILL.md](skills/wcag-audit-patterns/SKILL.md) |
-| `web-interface-guidelines` | Terse pre-commit sweep of UI code against the Vercel Web Interface Guidelines, across interaction, forms, layout, content, performance, and accessibility. | [skills/web-interface-guidelines/SKILL.md](skills/web-interface-guidelines/SKILL.md) |
 | `zod-v4` | Zod v4: schemas, v3 migration, errors, JSON Schema/OpenAPI, framework hooks. | [skills/zod-v4/SKILL.md](skills/zod-v4/SKILL.md) |
 
 ## Using these skills

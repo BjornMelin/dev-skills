@@ -1,0 +1,11 @@
+{
+  "schema": "skill_archive.v1",
+  "name": "web-interface-guidelines",
+  "status": "archived",
+  "archived_at": "2026-12-30T00:00:00Z",
+  "replacement": "interface-review",
+  "source_path": "skills/web-interface-guidelines",
+  "archived_path": "archive/skills/web-interface-guidelines",
+  "reason": "Superseded by the v1.26.4 better-* domain suite and interface-review, which cover accessibility, layout, typography, colors, UI polish, motion, and writing with sharper rules, removed-signal checks, and non-overlapping ownership.",
+  "restore": "Move archive/skills/web-interface-guidelines back to skills/web-interface-guidelines only if a single-file terse checklist is specifically needed without the better-* suite."
+}

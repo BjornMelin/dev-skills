@@ -1,0 +1,11 @@
+{
+  "schema": "skill_archive.v1",
+  "name": "improve-ui",
+  "status": "archived",
+  "archived_at": "2026-12-30T00:00:00Z",
+  "replacement": "better-interface",
+  "source_path": "skills/improve-ui",
+  "archived_path": "archive/skills/improve-ui",
+  "reason": "Overlapped better-interface, better-ui, and variant on design-system drift audits and surface refinements, causing trigger ambiguity across UI review sessions.",
+  "restore": "Move archive/skills/improve-ui back to skills/improve-ui only if a standalone design-plans/ drift planner is needed separately from better-interface."
+}

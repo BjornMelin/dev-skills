@@ -19,7 +19,8 @@
         "better-writing",
         "better-typography",
         "better-colors",
-        "better-ui"
+        "better-ui",
+        "better-motion"
       ]
     },
     "evidence": {

@@ -16,7 +16,7 @@ Those are all mechanically checkable. This closes that class:
   the schema enum
 * the mode caps in the router table match the consolidator's instructions
 * every `references/` path the router names exists
-* the six domain names are spelled identically everywhere they are enumerated
+* the seven domain names are spelled identically everywhere they are enumerated
 
 Usage: python3 tools/skill/check_interface_suite.py [repo-root]
 """
@@ -35,6 +35,7 @@ DOMAINS = [
     "better-typography",
     "better-colors",
     "better-ui",
+    "better-motion",
 ]
 LEVELS = ["HIGH", "MEDIUM", "LOW"]
 ROUTER = "skills/better-interface/SKILL.md"
@@ -202,7 +203,7 @@ def check_reference_paths(root: pathlib.Path, errors: list[str]) -> None:
 
 
 def check_domain_enums(root: pathlib.Path, errors: list[str]) -> None:
-    """Require every schema to enumerate the six domains identically.
+    """Require every schema to enumerate the seven domains identically.
 
     Args:
         root: Repository root directory.
@@ -216,9 +217,9 @@ def check_domain_enums(root: pathlib.Path, errors: list[str]) -> None:
                 f"{rel}: domain enum {sorted(enum)} != {sorted(DOMAINS)}"
             )
     coverage = json.loads(read(root, VERIFIED_SCHEMA))["properties"]["coverage"]
-    # Keyed by domain rather than an array: six required keys make "exactly
-    # six, none duplicated" structural. An array of six enum-bearing items
-    # admits six duplicates.
+    # Keyed by domain rather than an array: seven required keys make "exactly
+    # seven, none duplicated" structural. An array of seven enum-bearing items
+    # admits seven duplicates.
     if coverage.get("type") != "object":
         errors.append(
             f"{VERIFIED_SCHEMA}: coverage must be an object keyed by domain"
@@ -226,10 +227,10 @@ def check_domain_enums(root: pathlib.Path, errors: list[str]) -> None:
         return
     if sorted(coverage.get("required", [])) != sorted(DOMAINS):
         errors.append(
-            f"{VERIFIED_SCHEMA}: coverage must require all six domain keys"
+            f"{VERIFIED_SCHEMA}: coverage must require all seven domain keys"
         )
     if sorted(coverage.get("properties", {})) != sorted(DOMAINS):
-        errors.append(f"{VERIFIED_SCHEMA}: coverage keys != the six domains")
+        errors.append(f"{VERIFIED_SCHEMA}: coverage keys != the seven domains")
     for domain, entry in coverage.get("properties", {}).items():
         states = entry.get("properties", {}).get("state", {}).get("enum", [])
         if "not-in-scope" not in states:
