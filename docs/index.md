@@ -145,6 +145,9 @@ out of version control.
 
 - [Deep Researcher Skill](reference/deep-researcher-skill.md)
 - [Firecrawl Skill](../skills/firecrawl/SKILL.md)
+- [Founder Engineering](../skills/founder-engineering/SKILL.md) covers architecture,
+  product craft, and maintenance. Its optional Bun scripts inspect churn,
+  test coverage patterns, and branch size.
 - [Expo Motion Skill](../skills/expo-motion/SKILL.md): manifest-driven Expo and
   React Native motion guidance for Reanimated, Worklets, gestures, assets, and
   reduced motion.

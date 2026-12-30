@@ -2,10 +2,10 @@
   "schemaVersion": "agent_skills_lab_catalog.v1",
   "generatedAt": "2026-12-21T20:32:13.105010995Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "ca9313e2e5e84aba3c40e4cdaed8dc1c834bba80",
+  "sourceCommit": "8ffb6b8611988bda753d6a75277da9e5952fea2f",
   "sourceRef": "main",
-  "skillsCount": 103,
-  "totalSkillDirectories": 103,
+  "skillsCount": 104,
+  "totalSkillDirectories": 104,
   "installCommands": {
     "list": "npx skills add BjornMelin/dev-skills --list",
     "installAllCodex": "npx skills add BjornMelin/dev-skills --skill '*' -a codex",
@@ -2356,6 +2356,56 @@
       "package": {
         "path": "skills/dist/firecrawl.skill",
         "present": true,
+        "rejected": false
+      }
+    },
+    {
+      "name": "founder-engineering",
+      "slug": "founder-engineering",
+      "description": "Review or build software with founder-level ownership of architecture, product craft, performance, test value, and maintenance cost.",
+      "path": "skills/founder-engineering",
+      "skillMdPath": "skills/founder-engineering/SKILL.md",
+      "sourceUrls": {
+        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/founder-engineering",
+        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/founder-engineering/SKILL.md"
+      },
+      "installCommands": {
+        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill founder-engineering -g -a codex -y",
+        "codexProject": "npx skills add BjornMelin/dev-skills --skill founder-engineering -a codex",
+        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill founder-engineering"
+      },
+      "readinessLabels": [
+        "Valid",
+        "Documented",
+        "Resource-rich",
+        "Emerging"
+      ],
+      "qualitySignals": [
+        "readme_catalogued",
+        "docs_indexed",
+        "has_references",
+        "has_scripts",
+        "has_agents",
+        "resource_rich"
+      ],
+      "improvementSignals": [
+        "missing_dist_package"
+      ],
+      "resources": {
+        "references": 1,
+        "scripts": 3,
+        "assets": 0,
+        "templates": 0,
+        "agents": 1,
+        "total": 5
+      },
+      "exposure": {
+        "readme_catalog": true,
+        "docs_index": true
+      },
+      "package": {
+        "path": "skills/dist/founder-engineering.skill",
+        "present": false,
         "rejected": false
       }
     },
