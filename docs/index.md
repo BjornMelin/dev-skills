@@ -157,15 +157,14 @@ out of version control.
   `skills/better-interface/references/`, and the lane roles in
   [`subagents/claude`](../subagents/claude/ROLE_CATALOG.md) — taste and consolidator are
   read-only by tool scope; the evidence lane holds `Bash` and is non-mutating by instruction.
-  The suite includes eight explicitly invoked workflows:
+  The suite includes seven explicitly invoked workflows:
   [interface-review](../skills/interface-review/SKILL.md),
   [viewport-audit](../skills/viewport-audit/SKILL.md),
   [state-machine](../skills/state-machine/SKILL.md),
   [break](../skills/break/SKILL.md),
   [variant](../skills/variant/SKILL.md),
-  [explain-interface](../skills/explain-interface/SKILL.md),
-  [upskill](../skills/upskill/SKILL.md), and
-  [build-design](../skills/build-design/SKILL.md).
+  [explain-interface](../skills/explain-interface/SKILL.md), and
+  [upskill](../skills/upskill/SKILL.md).
 - [`kimi-ui-agent`](reference/kimi-ui-agent.md)
 - [Rust Skill Suite](reference/rust-skill-suite.md)
 - [Subagent Creator Skill](reference/subagent-creator.md)

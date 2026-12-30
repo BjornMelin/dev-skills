@@ -309,7 +309,6 @@ for local development and validation commands.
 | `better-ui` | Web UI surface and icon polish: concentric radii, optical alignment, layered shadows vs. borders, image outlines, and icon states. | [skills/better-ui/SKILL.md](skills/better-ui/SKILL.md) |
 | `better-writing` | Interface copy and UX writing: labels, errors, empty states, confirmations, voice consistency, and actionable microcopy. | [skills/better-writing/SKILL.md](skills/better-writing/SKILL.md) |
 | `break` | Stress-test one component on a temporary harness under hostile inputs, edge data, and extreme viewports; report what breaks. | [skills/break/SKILL.md](skills/break/SKILL.md) |
-| `build-design` | Build UI from a Figma file or design screenshot to match the design using the project's existing tokens and components. | [skills/build-design/SKILL.md](skills/build-design/SKILL.md) |
 | `bun-dev` | The Bun skill: development, build, and runtime knowledge (PM, lockfiles, monorepos, tests/build, TypeScript, Bun-native APIs, Vercel Bun runtime) plus an optional native audit/fix/validate engine (`codex-dev bun`). | [skills/bun-dev/SKILL.md](skills/bun-dev/SKILL.md) |
 | `caveman-compress` | Compress docs and prose for fewer tokens while keeping substance, code, URLs, and structure. | [skills/caveman-compress/SKILL.md](skills/caveman-compress/SKILL.md) |
 | `code-quality` | Scoped implementation and review: reuse, ownership, precise types, meaningful tests, and removal of accidental complexity. | [skills/code-quality/SKILL.md](skills/code-quality/SKILL.md) |

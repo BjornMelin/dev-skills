@@ -2,10 +2,10 @@
   "schemaVersion": "agent_skills_lab_catalog.v1",
   "generatedAt": "2026-12-21T20:32:13.105010995Z",
   "sourceRepository": "https://github.com/BjornMelin/dev-skills",
-  "sourceCommit": "3618e16d941a0d1ba850d9fd300c5b6adee337f1",
+  "sourceCommit": "ca9313e2e5e84aba3c40e4cdaed8dc1c834bba80",
   "sourceRef": "main",
-  "skillsCount": 104,
-  "totalSkillDirectories": 104,
+  "skillsCount": 103,
+  "totalSkillDirectories": 103,
   "installCommands": {
     "list": "npx skills add BjornMelin/dev-skills --list",
     "installAllCodex": "npx skills add BjornMelin/dev-skills --skill '*' -a codex",
@@ -888,55 +888,6 @@
       },
       "package": {
         "path": "skills/dist/break.skill",
-        "present": false,
-        "rejected": false
-      }
-    },
-    {
-      "name": "build-design",
-      "slug": "build-design",
-      "description": "Build UI from a Figma file or design screenshot to match the design using the project's existing tokens and components.",
-      "license": "MIT",
-      "path": "skills/build-design",
-      "skillMdPath": "skills/build-design/SKILL.md",
-      "sourceUrls": {
-        "directory": "https://github.com/BjornMelin/dev-skills/tree/main/skills/build-design",
-        "skillMd": "https://github.com/BjornMelin/dev-skills/blob/main/skills/build-design/SKILL.md"
-      },
-      "installCommands": {
-        "codexGlobal": "npx skills add BjornMelin/dev-skills --skill build-design -g -a codex -y",
-        "codexProject": "npx skills add BjornMelin/dev-skills --skill build-design -a codex",
-        "allAgents": "npx skills add BjornMelin/dev-skills --agent '*' --skill build-design"
-      },
-      "readinessLabels": [
-        "Valid",
-        "Documented",
-        "Emerging"
-      ],
-      "qualitySignals": [
-        "readme_catalogued",
-        "docs_indexed",
-        "has_references",
-        "has_agents"
-      ],
-      "improvementSignals": [
-        "missing_dist_package",
-        "missing_scripts"
-      ],
-      "resources": {
-        "references": 1,
-        "scripts": 0,
-        "assets": 0,
-        "templates": 0,
-        "agents": 1,
-        "total": 2
-      },
-      "exposure": {
-        "readme_catalog": true,
-        "docs_index": true
-      },
-      "package": {
-        "path": "skills/dist/build-design.skill",
         "present": false,
         "rejected": false
       }

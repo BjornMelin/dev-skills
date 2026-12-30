@@ -45,7 +45,7 @@ removed-line inspection to `interface-review`.
 
 The [suite's explicitly invoked workflows](../../docs/index.md#skill-references)
 also cover viewport audits, component states, stress tests, variants, interface
-explanations, skill authoring, and building from a design.
+explanations, and skill authoring.
 
 ## Why pinned model and effort
 
